@@ -36,3 +36,7 @@ There can be reasons why you may not want to contribute changes to govCMS:
 Because of these scenarios, you need to be able to keep separate the changes you make for your site and the change you make to your fork which will be contributable to the community. Therefore, in most project setups, developers use a version control instance for their site build and keep that separate from their modifications to govCMS tracked in their fork. However, the site repository will inherit changes from the govCMS fork.
 
 ![Workflow with custom site](https://raw.githubusercontent.com/wiki/govCMS/govCMS/assets/img/custom_workflow.png)
+
+Note from the diagram above that the developers make changes to both the fork and the site repository.
+* If a change is contributable to govCMS, it should be make in the fork and a pull request initiated. As the site repository inherits changes from the fork, this change will implicitly make it into the site repository.
+* If the change is a site specific change, then it should be made exclusively to the site repository only.
