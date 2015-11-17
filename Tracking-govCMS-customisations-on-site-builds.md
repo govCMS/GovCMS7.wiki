@@ -16,3 +16,21 @@ When you've made changes to your fork of govCMS, github will provide an option f
 * Make a pull request per change by feature/bug. 
 * Don't lope unrelated changes into a single pull request. If maintainers agree with some changes but not all of them, those changes they don't agree with will hold back those they do agree with from getting into the distribution.
 * Don't contribute changes that are specific to your site build. That's not valuable to anyone else but you.
+
+## Contributing in site build workflow
+If you're using govCMS to build a site and you need to modify govCMS to complete the site build, you can add these modifications to your govCMS fork and submit a pull request back to the govCMS community. Good examples of modifications that could be contributed back are:
+* Updates to existing modules inside govCMS
+* Adding modules to govCMS
+* Applying patches to existing modules
+* Modifications to the build process to make the govCMS build process more flexible
+* Enhancements or bug fixes to the govCMS profile or base theme
+
+**ProTip**: _govCMS uses Drupal modules to provide the majority of its functionality. Often govCMS contribution requires contributing changes to those Drupal modules on Drupal.org._
+
+## Making non-contributable changes to govCMS
+There can be reasons why you may not want to contribute changes to govCMS:
+* The changes contain site specific modifications that don't have any value to the community distribution
+* The changes are not aligned with the vision or goal the govCMS maintainers want for govCMS
+* You need to commit a site theme to version control
+
+Because of these scenarios, you need to be able to keep separate the changes you make for your site and the change you make to your fork which will be contributable to the community. Therefore, in most project setups, developers use a version control instance for their site build and keep that separate from their modifications to govCMS tracked in their fork. However, the site repository will inherit changes from the govCMS fork.
