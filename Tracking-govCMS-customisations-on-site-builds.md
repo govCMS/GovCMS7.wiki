@@ -9,6 +9,8 @@ The first step is to "fork" the govCMS codebase. This means to clone a version o
 ## Contributing back to govCMS
 When you've made changes to your fork of govCMS, github will provide an option for you to create a **Pull Request**. Pull requests are how you contribute your changes back to the community distribution. You'll need to provide a summary of the changes you made and why you made them. This is to help the maintainers understand why you made them and why they're valuable to the govCMS community distribution.
 
+![Pull request workflow](https://raw.githubusercontent.com/wiki/govCMS/govCMS/assets/img/pull_req.png)
+
 ### Tips for contributing changes to govCMS
 * When making git commits, commit small, logical pieces of code at a time. This granularity makes it easier to see what the changes are which makes them easier to review for acceptance.
 * Make a pull request per change by feature/bug. 
