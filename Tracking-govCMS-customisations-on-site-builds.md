@@ -40,3 +40,11 @@ Because of these scenarios, you need to be able to keep separate the changes you
 Note from the diagram above that the developers make changes to both the fork and the site repository.
 * If a change is contributable to govCMS, it should be make in the fork and a pull request initiated. As the site repository inherits changes from the fork, this change will implicitly make it into the site repository.
 * If the change is a site specific change, then it should be made exclusively to the site repository only.
+
+## Where do I make changes?
+| Type of change  | Where to make the change  | Why   |
+| --------------- |---------------------------| ------|
+| Adding a module | fork | Community maintainable code should be contributable to govCMS |
+| Creating a theme | site repo   | Site specific change, not contributable (unless is base theme) |
+| Modifying an existing module | fork | Should be modified on Drupal.org and a patch tracked in the fork till the change is comitted upstream |
+| Writing a customer module | site repo  | Likely to be a site specific change. Otherwise should be contributed to Drupal.org and then to the fork |
