@@ -34,3 +34,5 @@ There can be reasons why you may not want to contribute changes to govCMS:
 * You need to commit a site theme to version control
 
 Because of these scenarios, you need to be able to keep separate the changes you make for your site and the change you make to your fork which will be contributable to the community. Therefore, in most project setups, developers use a version control instance for their site build and keep that separate from their modifications to govCMS tracked in their fork. However, the site repository will inherit changes from the govCMS fork.
+
+![Workflow with custom site](https://raw.githubusercontent.com/wiki/govCMS/govCMS/assets/img/custom_workflow.png)
