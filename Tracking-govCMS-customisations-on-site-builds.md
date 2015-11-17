@@ -1,0 +1,16 @@
+When using govCMS outside of the govCMS [hosted offering by the Department of Finance](https://www.govcms.gov.au/), you'll have more flexibility to modify the govCMS codebase. This page documents how to go about doing that while continuing to be connected to the community distribution. There are several advantages to this approach:
+* **Continued support from the govCMS community.** You'll remain compatible to receive bug fixes, feature enhancements and security updates applied to the community distribution.
+* **The changes you make may be contributable back the community.** This means others in the community can contribute bug fixes and feature enhancements against your contributions. It also means others will benefit from the contributions that you make.
+* If you're able to get to a point where all your customisations are a contributed into the community distro, then your sites may be eligible for onboarding into the hosted service. **This is for Australian Government agencies only.**
+
+## Forking govCMS
+The first step is to "fork" the govCMS codebase. This means to clone a version of it that you may modify. Github supports this capability, all you need is a github account. On the [govCMS](https://github.com/govCMS/govCMS) homepage in the top left-hand corner is a "Fork" button. You can click this button to obtain a fork of govCMS. Github will create a copy of govCMS under your github user account. This version of govCMS is your to modify as you would like! 
+
+## Contributing back to govCMS
+When you've made changes to your fork of govCMS, github will provide an option for you to create a **Pull Request**. Pull requests are how you contribute your changes back to the community distribution. You'll need to provide a summary of the changes you made and why you made them. This is to help the maintainers understand why you made them and why they're valuable to the govCMS community distribution.
+
+### Tips for contributing changes to govCMS
+* When making git commits, commit small, logical pieces of code at a time. This granularity makes it easier to see what the changes are which makes them easier to review for acceptance.
+* Make a pull request per change by feature/bug. 
+* Don't lope unrelated changes into a single pull request. If maintainers agree with some changes but not all of them, those changes they don't agree with will hold back those they do agree with from getting into the distribution.
+* Don't contribute changes that are specific to your site build. That's not valuable to anyone else but you.
