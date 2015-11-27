@@ -10,3 +10,12 @@ The [packaged](https://www.drupal.org/project/govcms) of this product is availab
 
 ## Background
 govCMS is the product of the efforts of the Australian Department of Finance to produce a cross-government CMS platform that could utilise software reuse, cloud computing and reduced government spending. The Department of Finance offer a [managed service](https://www.govcms.gov.au/) where Australian government agencies can [purchase](https://www.govcms.gov.au/govcms-plans-and-pricing) website hosting.
+
+##Modules
+Modules are added to govCMS following an evaluation process that checks for the following characteristics:
+* Need 
+* Best option for a requirement
+* Maintainability
+* Security
+
+[A list of the modules in govCMS is available here](https://github.com/govCMS/govCMS/wiki/GovCMS-Modules)
