@@ -1,7 +1,7 @@
 ## About
 This project is about building an all-of-government content management system (CMS) in an open and transparent forum. Built on [Drupal](https://www.drupal.org/) under the GPL3 license, anybody is free to use, modify or contribute to govCMS.
 
-The [packaged](https://www.drupal.org/project/govcms) of this product is available on drupal.org.
+The [packaged version of govCMS](https://www.drupal.org/project/govcms) is available on drupal.org.
 
 ## Getting Started
 * [I'm familiar with Drupal and want to try it out](https://insight.acquia.com/free/register?distro=govcms&region=ap-southeast-2)
