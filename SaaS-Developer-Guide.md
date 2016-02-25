@@ -8,8 +8,13 @@ Often referred to as the "Blue/Green" model, [Site Collections](https://docs.acq
 
 Its important to note that Site Collection workflow is linear. You shouldn't change things on the primary site while a new release of the site is being worked on as these changes won't persist from the time the primary duplicate is snapped.
 
+* Read more about [Site Collections](https://docs.acquia.com/site-factory/manage/website/site-coll)
+* [Clearing site cache from the SaaS console](https://docs.acquia.com/site-factory/manage/website/cache)
+
 ### Registering a Theme Repo on SaaS
-The govCMS programme supports Drupal themes hosted on GitHub. To be able to deploy your theme repository to the SaaS Platform, you must add the [govhosting](https://github.com/govhosting) account as a read-only member of your repository (assuming its a private account).
+The govCMS programme supports Drupal themes hosted on GitHub. To be able to deploy your theme repository to the SaaS Platform, you must add the [govhosting](https://github.com/govhosting) account as a read-only member of your repository (assuming its a private account). Once this is done, the govCMS programme can setup the initial connection of your site theme to your site on the SaaS platform. Please see the link below for more about theme refreshes.
+
+* Read more about [theme management](https://docs.acquia.com/site-factory/theme/external)
 
 ### Developing outside of the SaaS environment
 Sometimes development needs to be conducted outside of the SaaS platform. For example, content migration tools are not included in govCMS and instead must be added to conduct migrations.
