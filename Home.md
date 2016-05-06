@@ -22,4 +22,4 @@ Modules are added to govCMS following an evaluation process that checks for the 
 * Maintainability
 * Security
 
-[A list of the modules in govCMS is available here](https://github.com/govCMS/govCMS/blob/master/drupal-org.make)
+[A list of the modules in govCMS is available here](https://github.com/govCMS/govCMS/blob/7.x-2.x/drupal-org.make)
