@@ -12,7 +12,7 @@ When you've made changes to your fork of govCMS, github will provide an option f
 ![Pull request workflow](https://raw.githubusercontent.com/wiki/govCMS/govCMS/assets/img/pull_req.png)
 
 ### Tips for contributing changes to govCMS
-* Never do work on `master`. Always create a new branch to complete changes on. Have a branch per change.
+* Never do work on `7.x-2.x`. Always create a new branch to complete changes on. Have a branch per change.
 * When making git commits, commit small, logical pieces of code at a time. This granularity makes it easier to see what the changes are which makes them easier to review for acceptance.
 * Make a pull request per change by feature/bug. If you're branching for each change you make, git will do this for you.
 * Don't lope unrelated changes into a single pull request. If maintainers agree with some changes but not all of them, those changes they don't agree with will hold back those they do agree with from getting into the distribution.
@@ -26,7 +26,7 @@ If you're using govCMS to build a site and you need to modify govCMS to complete
 * Modifications to the build process to make the govCMS build process more flexible
 * Enhancements or bug fixes to the govCMS profile or base theme
 
-**ProTip**: _govCMS uses Drupal modules to provide the majority of its functionality. Often govCMS contribution requires contributing changes to those Drupal modules on Drupal.org._
+> **ProTip**: _govCMS uses Drupal modules to provide the majority of its functionality. Often govCMS contribution requires contributing changes to those Drupal modules on Drupal.org._
 
 ## Making non-contributable changes to govCMS
 There can be many reasons why you may not want to contribute changes to govCMS:
