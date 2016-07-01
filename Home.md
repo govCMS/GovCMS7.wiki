@@ -13,7 +13,7 @@ A hosted version of govCMS is available to Australian Government agencies known 
 * [I'm developing a site on the govCMS SaaS Platform](https://github.com/govCMS/govCMS/wiki/SaaS-Developer-Guide)
 
 ## Background
-govCMS is the product of the efforts of the Australian Department of Finance to produce a cross-government CMS platform that could utilise software reuse, cloud computing and reduced government spending. The Department of Finance offer a [managed service](https://www.govcms.gov.au/) where Australian government agencies can [purchase](https://www.govcms.gov.au/govcms-plans-and-pricing) website hosting.
+govCMS is the product of the efforts of the Australian Department of Finance to produce a cross-government CMS platform that could utilise software reuse, cloud computing and reduced government spending. The Department of Finance offer a [managed service](https://www.govcms.gov.au/) where Australian government agencies can [purchase](https://www.govcms.gov.au/pricing) website hosting.
 
 ##Modules
 Modules are added to govCMS following an evaluation process that checks for the following characteristics:
