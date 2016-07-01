@@ -1,19 +1,26 @@
-## About
+## About govCMS
+
+###govCMS is completely open source
+
 This project is about building an all-of-government content management system (CMS) in an open and transparent forum. Built on [Drupal](https://www.drupal.org/) under the GPL3 license, anybody is free to use, modify or contribute to govCMS.
 
-The [packaged version of govCMS](https://www.drupal.org/project/govcms) is available on drupal.org.
+The [code used to run govCMS](https://www.drupal.org/project/govcms) is publicly available on drupal.org.
 
-### govCMS SaaS
-A hosted version of govCMS is available to Australian Government agencies known as govCMS SaaS. If you're interested in using this offering, please visit [https://www.govcms.gov.au/](https://www.govcms.gov.au/)
+### govCMS hosting options
+
+Australian Government agencies can [purchase](https://www.govcms.gov.au/pricing) website hosting.
+
+A [fully-managed version of govCMS](https://www.govcms.gov.au/) is available, known as govCMS <abbr title="Software as a Service">SaaS</abbr>. 
+
+A hosting-only service <abbr title="Platform as a Service">PaaS</abbr> is also available if you need more flexibility.
+
+govCMS was established by the Australian Department of Finance as a cross-government publishing platform that promotes software reuse, cloud computing and reduced government spending.
 
 ## Getting Started
-* [I'm familiar with Drupal and want to try it out](https://insight.acquia.com/free/register?distro=govcms&region=ap-southeast-2)
+* [I'm familiar with Drupal and want to try govCMS for free](https://insight.acquia.com/free/register?distro=govcms&region=ap-southeast-2)
 * [I want to host my site on govCMS](https://www.govcms.gov.au/)
 * [I'd like to contribute to the community](https://github.com/govCMS/govCMS/wiki/Contributing-to-govCMS)
-* [I'm developing a site on the govCMS SaaS Platform](https://github.com/govCMS/govCMS/wiki/SaaS-Developer-Guide)
-
-## Background
-govCMS is the product of the efforts of the Australian Department of Finance to produce a cross-government CMS platform that could utilise software reuse, cloud computing and reduced government spending. The Department of Finance offer a [managed service](https://www.govcms.gov.au/) where Australian government agencies can [purchase](https://www.govcms.gov.au/pricing) website hosting.
+* [I'm developing a site on the govCMS <abbr title="Software as a Service">SaaS</abbr> Platform](https://github.com/govCMS/govCMS/wiki/SaaS-Developer-Guide)
 
 ##Modules
 Modules are added to govCMS following an evaluation process that checks for the following characteristics:
@@ -22,4 +29,4 @@ Modules are added to govCMS following an evaluation process that checks for the 
 * Maintainability
 * Security
 
-[A list of the modules in govCMS is available here](https://github.com/govCMS/govCMS/blob/7.x-2.x/drupal-org.make)
+[Full list of modules used by govCMS](https://github.com/govCMS/govCMS/blob/7.x-2.x/drupal-org.make)
