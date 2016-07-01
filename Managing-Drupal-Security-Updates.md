@@ -7,7 +7,7 @@ Learn how to [Create a pull request](https://help.github.com/articles/creating-a
 
 ### What's in the pull request
 govCMS tracks contrib and core through [drush make](http://www.drush.org/en/master/make/) files. Applying an upgrade is really simple, its just a matter of editing the make file and changing the version number to the correct version. Here are some examples of how this works:
-* [Updateing CTools](https://github.com/govCMS/govCMS/pull/44)
+* [Updating CTools](https://github.com/govCMS/govCMS/pull/44)
 * [Updating Drupal core](https://github.com/govCMS/govCMS/pull/43)
 
 ## Validating the pull request
