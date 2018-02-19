@@ -23,5 +23,5 @@ When choosing to develop outside of the SaaS environment, it is important to be 
 
 | Parameter     | Value         |
 | ------------- |---------------|
-| PHP     | 5.5 (upgrade to 5.6 planned) |
+| PHP     | 5.6 (upgrade to 7.1 under assessment - Feb 2018) |
 | Memory Limit      | 128M      |
