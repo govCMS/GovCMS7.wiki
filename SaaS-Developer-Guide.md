@@ -1,6 +1,6 @@
 **IMPORTANT: Acquia is no longer the hosting provider for govCMS as of 30 November 2018. Some of the links to Acquia are no longer relevant. govCMS is now hosted with Amazee.io.**
 
-## Be sure to check out this page for the [The Unofficial SaaS Developer Guide](https://github.com/govCMS/govCMS/wiki/Unofficial-govCMS-SaaS-developer-guide)
+## Be sure to check out the [The Unofficial SaaS Developer Guide](https://github.com/govCMS/govCMS/wiki/Unofficial-govCMS-SaaS-developer-guide)
 
 This guide aims to assist govCMS site builders and developers with best practices towards successful site builds and community contribution.
 
