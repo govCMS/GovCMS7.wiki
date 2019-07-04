@@ -2,7 +2,7 @@
 
 This guide aims to assist govCMS site builders and developers with best practices towards successful site builds and community contribution.
 
-> **Be sure to check out the [The Unofficial SaaS Developer Guide](https://github.com/govCMS/govCMS/wiki/Unofficial-govCMS-SaaS-developer-guide)**
+> **Check out the [The Unofficial SaaS Developer Guide](https://github.com/govCMS/govCMS/wiki/Unofficial-govCMS-SaaS-developer-guide) for a look at how to get started, set up new sites, migrate in existing ones and not break stuff.**
 
 ## Developing on SaaS
 The govCMS SaaS platform is an environment that doesn't provide direct access to the codebase with the exception of the theme. The codebase is managed and reflects the latest release of the open govCMS project.
