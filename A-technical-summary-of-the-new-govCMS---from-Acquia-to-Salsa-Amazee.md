@@ -1,3 +1,5 @@
+**The following page was copied from [the govCMS Technical Summary](https://www.finance.gov.au/sites/default/files/GovCMS%20Technical%20summary.docx), on the Department of Finance website so some information may be outdated.**
+
 > After an open approach to market completed in July 2018, the Department of Finance (Finance) has selected Salsa Digital to provide program, application and support services for the next iteration of GovCMS. amazee.io, as a subcontractor, will provide 24/7 platform and infrastructure support and maintenance services.  
 
 > Salsa Digital is a digital agency, specialising in open source for open government, based in Collingwood, Victoria. amazee.io is a Drupal hosting specialist based in Switzerland, with staff around the globe, providing secure, high performance Drupal hosting solutions, managed by their open source hosting stack, Lagoon.
