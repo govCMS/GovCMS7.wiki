@@ -13,11 +13,11 @@ The new GovCMS integrates features such as containerisation, continuous integrat
 
 Other changes to the GovCMS platform include the addition of elasticity and autoscaling, which uses metrics from the hosting environments to automatically increase or decrease the amount of resources needed to power the platform. This can be triggered by a momentary surge in traffic to a site (or several sites) and will automatically scale down once the spike is over.  This feature also allows the platform to more efficiently allocate resources in periods of low activity, such as overnight, or at the weekend. Non-production environments will be configured to automatically conserve resources when not being used, instantly spinning up again on demand.
 
-##New tools and components for GovCMS
+## New tools and components for GovCMS
 
 The GovCMS platform will leverage a range of open source tools, as well as Drupal, including Docker, Lagoon, OpenShift (Kubernetes) and GitLab. Each of these tools has a strong community of existing users and developers that continue to evolve and extend their features. As GovCMS continues to evolve the contribution to the wider open source community will also continue.
 
-##Docker (https://www.docker.com/what-docker)
+## Docker (https://www.docker.com/what-docker)
 
 Docker is an open source tool and the most commonly used implementation of containerisation. A container is a structure where any application can be stored, transported and run.  It’s a way to package the application and its dependencies so it then becomes easy to install the application. Every container is created in seconds from a set of preconfigured images that have everything needed to run a Drupal site. To update an application, developers change the code in the container image(s), then redeploy the container to run on their chosen host.   
 
