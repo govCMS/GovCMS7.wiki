@@ -1,4 +1,4 @@
-# govCMS SaaS project
+This guide has a repo! https://github.com/T-Fletcher/govCMS-SaaS-guide
 
 **Current as of 21 February 2019.**
 
