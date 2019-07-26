@@ -11,8 +11,11 @@ This wiki is focussed on developers and site builders who are getting started on
 ## Guide to maintaining this wiki
 
 * Avoid duplication, use links to existing material.
+* Try to use existing top-level sections.
 * Try not to assume existing knowledge of Drupal, Docker, Lagoon, IRAP, CAB and "How things are in government"
-* If possible, please use http://asciiflow.com to draw diagrams. 
+* If possible, please use http://asciiflow.com to draw diagrams.
+* Use [Scratchpad](https://github.com/govCMS/govCMS/wiki/_Scratchpad) if in doubt.
+* You can currently ping [Si](mailto:simon@hobbs.id.au) if there are serious issues with accuracy or structure.
 
 ## Useful links
 
@@ -27,6 +30,3 @@ Are you looking for something else? Here are some quick links to get you to your
 * Learn about the [Lagoon platform](https://lagoon.readthedocs.io/en/latest/).
 * Learn about [Drupal CMS](https://www.drupal.org).
 
-## Communication channels
-
-TODO
