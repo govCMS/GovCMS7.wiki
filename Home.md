@@ -11,7 +11,7 @@ This wiki is focussed on developers and site builders who are getting started on
 ## Guide to maintaining this wiki
 
 * Avoid duplication, use links to existing material.
-* Try not to assume existing knowledge of Drupal, Docker, Lagoon, OpenShift, etc
+* Try not to assume existing knowledge of Drupal, Docker, Lagoon, OpenShift and "How things are in government", etc
 * If possible, please use http://asciiflow.com to draw diagrams. 
 
 ## Useful links
