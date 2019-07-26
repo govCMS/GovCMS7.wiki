@@ -1,6 +1,6 @@
 ## Scope
 
-This wiki is focussed on developers and site builders who are getting started on the platform. The goal is to use clear language, useful overviews, and supplement this with links to other resources. 
+This wiki is focussed on developers and site builders who are getting started with GovCMS. The goal is to use clear language, useful overviews, and supplement this with links to other resources. 
 
 ## Guide to maintaining this wiki
 
