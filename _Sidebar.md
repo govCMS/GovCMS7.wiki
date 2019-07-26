@@ -1,5 +1,5 @@
-Overview
-How things work
-Where things live
-Getting involved
-FAQ
+* Overview
+* How things work
+* Where things live
+* Getting involved
+* FAQ
