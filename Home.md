@@ -6,7 +6,7 @@ Welcome to the GovCMS developer wiki. This is a community maintained wiki which 
 
 ## Contents
 
-* [Before you start](https://www.google.com)
+* [Overview](https://github.com/govCMS/govCMS/wiki/Overview)
 * [How things work](https://www.google.com)
 * [Where things live](https://www.google.com)
 * [Getting involved](https://www.google.com)
