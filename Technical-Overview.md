@@ -1,3 +1,54 @@
+This page is a technical overview of the GovCMS *hosting* platform. [TODO where is the distribution docs live]
+
+## Main components
+
+   +-----------------------------+
+L  | php     ||        ||        |   <----- Containers are the
+O  | ------- || ------ || ------ |          same local & remote.
+C  | mariadb ||        ||        |
+A  | ------- || ------ || ------ |
+L  | nginx   ||        ||        |
+   | ------- || ------ || ------ |
+   | test    ||        ||        |
+   +-----------------------------+
+   | Docker                      |
+   +---+-------------------------+
+       ^
+       |
+       |
+    +--+--------------+
+    |                 |
+    |  Gitlab         |
+    |                 |
+    |  Code           |
+    |  Drupal         |
+    |  Docker config  |
+    |  Test scripts   |
+    |                 |           Multiple separate projects
+    |                 |
+    +--+--------------+           |         |         |
+       |                          |         |         |
+       |                          |         |         |
+       v                          v         v         v
+   +----------------+-------------+---------+---------+---------------+
+P  |   |            | php     ||        ||        ||        ||        |
+L  |   |            | ------- || ------ || ------ || ------ || ------ |
+A  |   +----------> | mariadb ||        ||        ||        ||        |
+T  |   |            | ------- || ------ || ------ || ------ || ------ |
+F  |   | Lagoon     | nginx   ||        ||        ||        ||        |
+O  |   | (Amazee)   +-------------------------------------------------+
+R  |   |            |                                                 |
+M  |   +----------> |    OpenShift (Kubernetes, Docker images)        |
+   |                |                                                 |
+   +------------------------------------------------------------------+
+                    |                                                 |
+                    |    AWS (Sydney)                                 |
+                    |                                                 |
+                    +-------------------------------------------------+
+
+
+
+
 **The following page was copied from [the govCMS Technical Summary](https://www.finance.gov.au/sites/default/files/GovCMS%20Technical%20summary.docx), on the Department of Finance website so some information may be outdated.**
 
 > After an open approach to market completed in July 2018, the Department of Finance (Finance) has selected Salsa Digital to provide program, application and support services for the next iteration of GovCMS. amazee.io, as a subcontractor, will provide 24/7 platform and infrastructure support and maintenance services.  
