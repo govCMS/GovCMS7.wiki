@@ -1,3 +1,4 @@
-|A | B | C |
+| Category | Drupal 7 | Drupal 8 |
 | -- | -- | -- |
-| test | one | two |
+| Templates | lots
+of test | two |
