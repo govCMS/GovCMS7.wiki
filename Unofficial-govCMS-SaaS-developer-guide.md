@@ -1,4 +1,4 @@
-** This is a copy of the "Unofficial govCMS SaaS developer guide" on the [GovCMS Wiki] (https://github.com/govCMS/govCMS/wiki). Please update the wiki if you have any corrections or improvements. **
+**This is a copy of the "Unofficial govCMS SaaS developer guide" on the [GovCMS Wiki] (https://github.com/govCMS/govCMS/wiki). Please update the wiki if you have any corrections or improvements.**
 
 # govCMS SaaS project
 
