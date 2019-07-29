@@ -30,7 +30,8 @@
   <td>
   </td>
   <td>
-    <a href="mailto:to@do.com">GovCMS Satis</a> (Source)<br />
+    <a href="mailto:to@do.com">Satis</a><br />
+    &raquo; <a href="https://www.drupal.org/project/govcms">satis.govcms.gov.au</a>
     <a href="mailto:to@do.com">Whitelist</a><br />
     <a href="mailto:to@do.com">Scaffolding</a>
   </td>
