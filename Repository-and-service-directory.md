@@ -1,37 +1,37 @@
 ## Git repositories
 
 <table>
-<th><td>Category</td><td>Drupal 7</td><td>Drupal 8</td></th>
+<tr><th>Category</th><th>Drupal 7</th><th>Drupal 8</th></tr>
 <tr>
-  <th>Templates / scaffold</th>
+  <td>Templates / scaffold</td>
   <td>
   </td>
   <td>
   </td>
 </tr>
 <tr>
-  <th>Composer packages</th>
+  <td>Composer packages</td>
   <td>
   </td>
   <td>
   </td>
 </tr>
 <tr>
-  <th>Drupal distro, etc</th>
+  <td>Drupal distro, etc</td>
   <td>
   </td>
   <td>
   </td>
 </tr>
 <tr>
-  <th>Docker base images</th>
+  <td>Docker base images</td>
   <td>
   </td>
   <td>
   </td>
 </tr>
 <tr>
-  <th>Docker registries</th>
+  <td>Docker registries</td>
   <td>
   </td>
   <td>
