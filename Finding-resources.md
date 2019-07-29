@@ -1,6 +1,21 @@
-The majority of public artifacts are found either in Github or Docker hub. This page is not a complete list, it does not list obsolete services and repositories.
+This page is useful to get a bird's eye view of the GovCMS digital landscape. Included here are:
+
+* Digital communication channels
+* Key Git repositories
+* Key Docker Hub registry locations
+
+## Communication channels
+
+There are a number of communication channels to use both formal and informal, this is to ensure that GovCMS users are able to share information easily.
+
+* [Help desk](https://www.govcms.support/support/login) for existing customers
+* [GovCMS Community](https://community.govcms.gov.au/)
+* [GovCMS on GovTeams](https://www.govteams.gov.au/register)
+* [Drupal Slack](http://drupalslack.herokuapp.com/) (#australia-nz) has great timezone support for Drupal in general
 
 ## Git repos » services
+
+The majority of public artifacts are found in either in Github or Docker hub. This page section is not intended to be a complete list, it does not list obsolete services and repositories for example.
 
 <table>
 <tr><th>Category</th><th>Drupal 7</th><th>Drupal 8</th></tr>
