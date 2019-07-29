@@ -1,5 +1,6 @@
 * [Overview](https://www.google.com)
-* [How things work](https://www.google.com)
+* [Hosting Platform Overview](https://www.google.com)
+* [Drupal Distribution Overview](https://www.google.com)
 * [Where things live](https://www.google.com)
 * [Getting involved](https://www.google.com)
 * [FAQ](https://www.google.com)
