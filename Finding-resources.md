@@ -1,3 +1,5 @@
+The majority of public artifacts are found either in Github or Docker hub. This page is not a complete list, it does not list obsolete services and repositories.
+
 ## Git repos » services
 
 <table>
