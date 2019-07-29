@@ -9,7 +9,7 @@ Welcome to the GovCMS developer wiki. This is a community maintained wiki which 
 * Avoid duplication, use links to existing material.
 * Avoid writing in the 1st as it implies the GovCMS team is speaking.
 * Try to use existing top-level sections.
-* Try not to assume existing knowledge of Drupal, Docker, Lagoon, IRAP, CAB and "How things are in government"
+* Imagine the reader has basic working knowledge of Docker, Lagoon, IRAP, and other acronyms.
 * Where practical, please use http://asciiflow.com to draw diagrams.
 * Feel free to use the [Scratchpad](https://github.com/govCMS/govCMS/wiki/_Scratch-pad) for incoming material or questions.
 * During 2019, you can ping [Si](mailto:simon@hobbs.id.au) if there are serious issues with accuracy or structure.
