@@ -53,7 +53,7 @@ P  |   |            | php     | | php     | | php     | | php     |
 L  |   |            | ------- | | ------- | | ------- | | ------- |
 A  |   l----------> | nginx   | | nginx   | | nginx   | | nginx   |
 T  |   |            | ------- | | ------- | | ------- | | ------- |
-F  |   | Lagoon     | redi    | | redis   | |         | | solr    |
+F  |   | Lagoon     | redis   | | redis   | |         | | solr    |
 O  |   | (Amazee)   +---------+-+---------+-+---------+-+---------+
 R  |   |            |                                             |
 M  |   l------------>   OpenShift (Kubernetes, Docker images)     |
