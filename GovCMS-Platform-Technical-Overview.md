@@ -1,7 +1,22 @@
-This page is a technical overview of the GovCMS *hosting* platform. [TODO where is the distribution docs live]
+GovCMS hosting platform is designed to host Drupal CMS websites. The platform intentionally uses as many open source components as possible, in almost all cases the configuration of all the tools is managed in code.
 
 ## Main components
 
+The key points to the GovCMS platform are:
+
+* Github is used for public code (ie. open source code)
+* GitLab is used for continuous integration and test scripts
+* GitLab for some private repositories
+* The web server, PHP, etc run as individual docker containers
+* Where possible, we use the same containers locally and in the cloud
+* Lagoon (Amazee.io) co-ordinates the moving parts
+* OpenShift (RedHat) is used for Docker in the cloud (Kubernetes)
+* Docker is used by developers locally
+* Projects are federated (eg. projects do not share containers)
+
+## Basic Architecture
+
+```
    +-----------------------------+
 L  | php     ||        ||        |   <----- Containers are the
 O  | ------- || ------ || ------ |          same local & remote.
@@ -24,28 +39,27 @@ L  | nginx   ||        ||        |
     |  Drupal         |
     |  Docker config  |
     |  Test scripts   |
-    |                 |           Multiple separate projects
     |                 |
-    +--+--------------+           |         |         |
+    +--+--------------+           Multiple separate projects
        |                          |         |         |
        |                          |         |         |
        v                          v         v         v
    +----------------+-------------+---------+---------+---------------+
 P  |   |            | php     ||        ||        ||        ||        |
 L  |   |            | ------- || ------ || ------ || ------ || ------ |
-A  |   +----------> | mariadb ||        ||        ||        ||        |
+A  |   l----------> | mariadb ||        ||        ||        ||        |
 T  |   |            | ------- || ------ || ------ || ------ || ------ |
 F  |   | Lagoon     | nginx   ||        ||        ||        ||        |
 O  |   | (Amazee)   +-------------------------------------------------+
 R  |   |            |                                                 |
-M  |   +----------> |    OpenShift (Kubernetes, Docker images)        |
+M  |   l----------> |    OpenShift (Kubernetes, Docker images)        |
    |                |                                                 |
    +------------------------------------------------------------------+
                     |                                                 |
                     |    AWS (Sydney)                                 |
                     |                                                 |
                     +-------------------------------------------------+
-
+```
 
 
 
