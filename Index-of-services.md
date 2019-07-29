@@ -31,7 +31,7 @@
   </td>
   <td>
     <a href="mailto:to@do.com">Satis</a><br />
-    &raquo; <a href="https://www.drupal.org/project/govcms">satis.govcms.gov.au</a>
+    &raquo; <a href="https://www.drupal.org/project/govcms">satis.govcms.gov.au</a><br />
     <a href="mailto:to@do.com">Whitelist</a><br />
     <a href="mailto:to@do.com">Scaffolding</a>
   </td>
@@ -48,21 +48,3 @@
   </td>
 </tr>
 </table>
-
-## Docker
-
-<table>
-<tr><th>Category</th><th>Amazee</th><th>GovCMS</th><th>Registry></th></tr>
-<tr>
-  <td>
-    <a href="">PHP<br />
-    <a href="">PHP<br />
-    <a href="">PHP<br />
-    <a href="">PHP<br />
-    <a href="">PHP<br />
-  </td>
-  <td>
-    <a href="">SaaS D7</a>
-  </td>
-</tr>
-
