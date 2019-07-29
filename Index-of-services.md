@@ -1,4 +1,4 @@
-## Git repos @raquo; services
+## Git repos » services
 
 <table>
 <tr><th>Category</th><th>Drupal 7</th><th>Drupal 8</th></tr>
@@ -48,3 +48,5 @@
   </td>
 </tr>
 </table>
+
+
