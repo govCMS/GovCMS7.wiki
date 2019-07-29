@@ -2,9 +2,7 @@
 
 ## Introduction
 
-Welcome to the GovCMS developer wiki. This is a community maintained wiki which is curated by the GovCMS team at the Department of Finance. It should be a good place to start for both beginners and advanced developers to get an overview of the GovCMS stack.
-
-This wiki is focussed on developers and site builders who are getting started with GovCMS. The goal is to use clear language, useful overviews, and supplement this with links to other resources. 
+Welcome to the GovCMS developer wiki. This is a community maintained wiki which is curated by the GovCMS team at the Department of Finance. This wiki is focussed on developers and site builders who are getting started with GovCMS. The goal is to use clear language, useful overviews, and supplement this with links to other resources. 
 
 ## Guide to maintaining this wiki
 
