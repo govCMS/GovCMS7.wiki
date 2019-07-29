@@ -1,4 +1,4 @@
-GovCMS hosting platform is designed to host Drupal CMS websites. The platform intentionally uses as many open source components as possible, in almost all cases the configuration of all the tools is managed in code.
+GovCMS hosting platform is designed to host Drupal CMS websites. Services run primarily in Docker containers. The tooling is almost exclusively open source, and the configuration for most of the tools is managed in code.
 
 ## Main components
 
@@ -10,8 +10,8 @@ The key points to the GovCMS platform are:
 * The web server, PHP, etc run as individual docker containers
 * Where possible, we use the same containers locally and in the cloud
 * Lagoon (Amazee.io) co-ordinates the moving parts
-* OpenShift (RedHat) is used for Docker in the cloud (Kubernetes)
-* Docker is used by developers locally
+* OpenShift (Kubernetes by Redhat) orchestrates Docker in the cloud
+* Docker Compose orchestrates local development on Docker
 * Projects are federated (eg. projects do not share containers)
 
 ## Basic Architecture
