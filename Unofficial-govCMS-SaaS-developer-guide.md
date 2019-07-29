@@ -1,12 +1,10 @@
-**Be sure to replicate any changes here in the [govCMS developer guide](https://github.com/govCMS/govCMS/wiki/Unofficial-govCMS-SaaS-developer-guide)!**
+** This is a copy of the "Unofficial govCMS SaaS developer guide" on the [GovCMS Wiki] (https://github.com/govCMS/govCMS/wiki). Please update the wiki if you have any corrections or improvements.**
 
 # govCMS SaaS project
 
 **Current as of 21 February 2019.**
 
 You're reading the doco! Good on you, keep going! 
-
-**IMPORTANT: This guide was written by a govCMS SaaS user, NOT by the govCMS team, and should therefore NOT be considered official documentation. Use at your own risk!**
 
 This guide allows you to spin up a new govCMS Drupal 7 SaaS site locally using Docker, then import an existing SaaS site over it for local development. It covers using Windows, Linux or Mac OS, and assumes basic web developer knowledge and experience using a command line. 
 
