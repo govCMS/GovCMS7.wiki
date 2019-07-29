@@ -1,4 +1,4 @@
-GovCMS hosting platform is designed to host Drupal CMS websites. Services run primarily in Docker containers. The tooling is almost exclusively open source, and the configuration for most of the tools is managed in code.
+GovCMS hosting platform is designed to host Drupal CMS websites and support continuous deployment. Services run primarily in Docker containers. The tooling is almost exclusively open source, and the configuration for most of the tools is managed in code.
 
 ## Main components
 
