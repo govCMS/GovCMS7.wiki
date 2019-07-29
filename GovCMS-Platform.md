@@ -51,17 +51,16 @@ L  | nginx    | | nginx    | | nginx    |
    +----------------+---------+-+---------+-+---------+-+---------+
 P  |   |            | php     | | php     | | php     | | php     |
 L  |   |            | ------- | | ------- | | ------- | | ------- |
-A  |   l----------> | mariadb | | mariadb | | mariadb | | mariadb |
+A  |   l----------> | nginx   | | nginx   | | nginx   | | nginx   |
 T  |   |            | ------- | | ------- | | ------- | | ------- |
-F  |   | Lagoon     | nginx   | | nginx   | | nginx   | | nginx   |
+F  |   | Lagoon     | redi    | | redis   | |         | | solr    |
 O  |   | (Amazee)   +---------+-+---------+-+---------+-+---------+
 R  |   |            |                                             |
 M  |   l------------>   OpenShift (Kubernetes, Docker images)     |
    |                |                                             |
    +--------------------------------------------------------------+
-   |                                                              |
    |                    AWS (Sydney)                              |
-   |                                                              |
+   |                    inc. RDS for database                     |
    +--------------------------------------------------------------+
 ```
 
