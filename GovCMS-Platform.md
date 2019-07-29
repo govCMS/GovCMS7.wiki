@@ -4,14 +4,14 @@ GovCMS hosting platform is designed to host Drupal CMS websites and support cont
 
 The key points to the GovCMS platform are listed here, with additional information (or links) further down.
 
-* Github is used for public code (ie. open source code)
+* GitHub is used for public code (ie. open source code)
 * GitLab is used for continuous integration and test scripts
-* GitLab for some private repositories
+* GitLab is used for some private repositories
 * The web server, PHP, etc run as individual docker containers
 * Where possible, we use the same containers locally and in the cloud
 * Lagoon (Amazee.io) co-ordinates the moving parts
-* OpenShift (Kubernetes by Redhat) orchestrates Docker in the cloud
-* Docker Compose orchestrates local development on Docker
+* OpenShift (Kubernetes by Redhat) orchestrates Docker containers in the cloud
+* Docker Compose orchestrates containers for local development using Docker
 * Projects are federated (eg. projects do not share containers)
 
 ## Basic Architecture
