@@ -31,15 +31,15 @@ L  | nginx   ||        ||        |
        ^
        |
        |
-    +--+--------------+        +---------------+
-    |                 | ------ |               |
-    |  Gitlab         | ------ |  Github       |
-    |                 | ------ |               |
-    |  Code           |        |  open source  |
-    |  Test scripts   |        |               |
-    |  Docker config  |        +---------------+
-    |                 |
-    |                 |
+    +--+--------------+        +----------------+
+    |                 |--------|                |
+    |  Gitlab         |        |  Github        |
+    |                 |        |                |
+    |  Testing        |        |  open source   |
+    |  CI             |        |  code where    |
+    |  Some code      |        |  possible      |
+    |                 |        |                |
+    |                 |        +----------------+
     +--+--------------+
        |                          
        |                          Multiple separate projects
