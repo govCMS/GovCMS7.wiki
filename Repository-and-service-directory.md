@@ -3,43 +3,43 @@
 <table>
 <tr><th>Category</th><th>Drupal 7</th><th>Drupal 8</th></tr>
 <tr>
-  <td>Templates / scaffold</td>
+  <td>Templates</td>
   <td>
-    [SaaS Scaffold D7]()
-    [PaaS Scaffold D8]()
+    <a href="">SaaS Scaffold D7</a>
+    <a href="">PaaS Scaffold D8</a>
   </td>
   <td>
-    [SaaS Scaffold D7]()
-    [PaaS Scaffold D8]()
-    [UIKit starter theme]()
-  </td>
-</tr>
-<tr>
-  <td>Drupal distro, etc</td>
-  <td>
-    [GovCMS 7]()
-  </td>
-  <td>
-    [GovCMS 8]()
+    <a href="">SaaS Scaffold D7</a>
+    <a href="">PaaS Scaffold D8</a>
+    <a href="">UIKit starter theme</a>
   </td>
 </tr>
 <tr>
-  <td>Composer sources</td>
+  <td>Drupal distribution</td>
   <td>
+    <a href="">GovCMS 7</a>
   </td>
   <td>
-    [GovCMS Satis]()
-    [Whitelist]()
-    [Scaffold tools]()
+    <a href="">GovCMS 8</a>
   </td>
 </tr>
 <tr>
-  <td>Docker base images</td>
+  <td>Composer</td>
   <td>
-    [GovCMS Lagoon]()
   </td>
   <td>
-    [GovCMS Lagoon 8]()
+    <a href="">GovCMS Satis</a>
+    <a href="">Whitelist</a>
+    <a href="">Scaffold tools</a>
+  </td>
+</tr>
+<tr>
+  <td>Docker</td>
+  <td>
+    <a href="">GovCMS Lagoon</a>
+  </td>
+  <td>
+    <a href="">GovCMS Lagoon 8</a>
   </td>
 </tr>
 </table>
