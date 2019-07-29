@@ -1,4 +1,4 @@
-GovCMS hosting platform is designed to host Drupal CMS websites and support continuous deployment. Services run primarily in Docker containers. The tooling is almost exclusively open source, and the configuration for most of the tools is managed in code.
+GovCMS hosting platform is designed to host Drupal CMS websites and support continuous deployment. Services run primarily in Docker containers which run on OpenShift (Kubernetes) in AWS. The tooling is almost exclusively open source, and the configuration for most of the tools is managed in code.
 
 ## Main components
 
@@ -64,34 +64,22 @@ M  |   l----------> |    OpenShift (Kubernetes, Docker images)        |
                     +-------------------------------------------------+
 ```
 
-## OpenShift (https://www.openshift.com/learn/what-is-openshift)  
+## Services
+
+### OpenShift (https://www.openshift.com/learn/what-is-openshift)  
 
 OpenShift is a security-focussed open source container application platform based on top of Docker containers, and is a tool to automate the build, deployment, and management of enterprise applications on Kubernetes. The OpenShift Container Platform is supported and maintained by RedHat, providing stability for version upgrades as well as managing any security patches.
 
-## Kubernetes (https://kubernetes.io)
+### Kubernetes (https://kubernetes.io)
 
 Kubernetes is an open source orchestration system, originally created by Google, for automating the deployment, scaling, and management of containerized applications, eliminating many of the manual processes involved in running at scale.
 
-Kubernetes will automatically resolve issues with any container, site or availability zone. Self-healing capabilities ensure automated recovery of individual sites, or in the most extreme case, entire physical data centres (availability zones).
+Kubernetes will automatically resolve issues with any container, site or availability zone. Self-healing capabilities ensure automated recovery of individual sites, or in the most extreme case, entire physical data centers (availability zones).
 
-## GitLab (https://about.gitlab.com)
+### Lagoon (https://lagoon.readthedocs.io/en/latest/)
 
-GitLab is an open source Git repository manager with issue management, version control, code review, monitoring, CI and CD. GitLab's included continuous integration and continuous deployment tools automate the merging of changes and updates to code, and to start the process to deploy those changes into the online environments.  
+Lagoon from Amazee.io is made up of a number of interconnected open source services working together on OpenShift - at a high level, these services and tools include things like GraphQL API, Rabbit MQ, Ansible scripts. By using Docker Compose locally, when you push your repository Lagoon determines what images to deploy for you from the same configuration files, which means your remote hosting uses the same images as your local setup.
 
-GitLab will also be used to manage the distribution release and patch process – allowing precise control over the availability of GovCMS releases, and the ability to create on-demand test environments for agencies to test upcoming features and releases.
+### GitLab (https://about.gitlab.com)
 
-
-MAYBE "FUTURE IDEAS"
-
-## New processes and iterative improvements
-
-As we deploy the new GovCMS platform, continuous improvement and optimisation of the platform will be a priority.  Finance will work collaboratively with Salsa Digital and amazee.io, tuning resource allocation, optimising content caching strategies and using the monitoring, logging and reporting tools to understand every aspect of the platform and its performance.  
-
-Configuration of deployment workflows, the provision of easy-to-understand audit checkpoints and a range of automation enhancements such as automated regression testing will make it easier for agencies to develop, manage and enhance their websites. Finance is also exploring opportunities to embed automated visual regression and accessibility testing in the site deployment workflow.
-Another enhancement planned for GovCMS customers will be a new service and support desk tool. The GovCMS service desk will also use Amazon AWS for hosting, in an Australian datacentre.
-
-[MOVE TO GOVERNANCE]
-
-## GovCMS SaaS and PaaS Security Roadmap
-
-Work is already underway on the preparation of the necessary documentation required for IRAP certification.  GovCMS is going to take a two-stage approach, accrediting the whole platform (both SaaS and PaaS) to UNCLASSIFIED initially, but with a clear roadmap to achieving an UNCLASSIFIED-DLM rating in early 2019.
+GitLab is an open source Git repository manager with issue management, version control, code review, monitoring, continuous integration and continuous deployment. GitLab will also be used to manage the release and patch process – allowing precise control over the availability of GovCMS releases, with the ability to create on-demand test environments for agencies to test upcoming features and releases.
