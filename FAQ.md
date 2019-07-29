@@ -1,6 +1,8 @@
-**This page will edited by the GovCMS team. We've recently updated some other docs and are deciding if a FAQ section would be useful. It might be a good place to add random pieces of information to keep the other pages simple. It also allows us to reference roadmap items. We welcome random items here, we might split them up later. - GovCMS team**
+**From GovCMS team** We've recently updated some other docs and are deciding if a FAQ section would be useful. It might be a good place to add random pieces of information to keep the other pages simple. It also allows us to reference roadmap items. We welcome random items here, we might split them up later
 
 **Is my custom GovCMS theme IRAP certified?**
+
+TODO
 
 **How do I get new modules into the GovCMS distribution**
 
