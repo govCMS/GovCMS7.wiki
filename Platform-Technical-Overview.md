@@ -31,16 +31,18 @@ L  | nginx   ||        ||        |
        ^
        |
        |
+    +--+--------------+        +---------------+
+    |                 | ------ |               |
+    |  Gitlab         | ------ |  Github       |
+    |                 | ------ |               |
+    |  Code           |        |  open source  |
+    |  Test scripts   |        |               |
+    |  Docker config  |        +---------------+
+    |                 |
+    |                 |
     +--+--------------+
-    |                 |
-    |  Gitlab         |
-    |                 |
-    |  Code           |
-    |  Drupal         |
-    |  Docker config  |
-    |  Test scripts   |
-    |                 |
-    +--+--------------+           Multiple separate projects
+       |                          
+       |                          Multiple separate projects
        |                          |         |         |
        |                          |         |         |
        v                          v         v         v
