@@ -12,8 +12,8 @@ Here are some quick links to get you to started.
 * GovCMS for [product evaluators](https://www.govcms.gov.au/how-it-works).
 * [Get support](https://www.govcms.support/support/login) for your existing site.
 * [Contact GovCMS](https://www.govcms.gov.au/apply-site) about hosting.
-* Learn about the [GovCMS Drupal 8](https://www.drupal.org/project/govcms8) distribution, and [Drupal 7](https://www.drupal.org/project/govcms).
-* Read about the how the current [GovCMS platform was born](https://www.finance.gov.au/blog/2018/07/announcement-new-service-provider-govcms/).
+* Learn about the [GovCMS Drupal 8](https://www.drupal.org/project/govcms8) distribution, and [GovCMS Drupal 7](https://www.drupal.org/project/govcms).
+* Read about how the current [GovCMS platform was born](https://www.finance.gov.au/blog/2018/07/announcement-new-service-provider-govcms/).
 * Get [GovCMS training](https://www.govcms.gov.au/support/training).
 * Learn about the [Lagoon platform](https://lagoon.readthedocs.io/en/latest/).
 * Learn about [Drupal CMS](https://www.drupal.org).
