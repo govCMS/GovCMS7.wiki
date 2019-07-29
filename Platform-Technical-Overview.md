@@ -18,9 +18,9 @@ The key points to the GovCMS platform are listed here, with additional informati
 
 ```
    +-----------------------------+
-L  | php     ||        ||        |   <----- Containers are the
+L  | php     || php    || ...    |   <----- Containers are the
 O  | ------- || ------ || ------ |          same local & remote.
-C  | mariadb ||        ||        |
+C  | mariadb || ...    ||        |
 A  | ------- || ------ || ------ |
 L  | nginx   ||        ||        |
    | ------- || ------ || ------ |
