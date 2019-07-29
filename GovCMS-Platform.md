@@ -17,18 +17,18 @@ The key points to the GovCMS platform are listed here, with additional informati
 ## Basic Architecture
 
 ```
-    site1.com  site2.com  
-   +------------------------------+
-L  | php     || php     || ...    |   <----- Containers are the
-O  | ------- || ------- || ------ |          same local & remote.
-C  | mariadb || ...     ||        |
-A  | ------- || ------- || ------ |
-L  | nginx   ||         ||        |
-   | ------- || ------- || ------ |
-   | test    ||         ||        |
-   +------------------------------+
-   | Docker                       |
-   +---+--------------------------+
+    site1.com   site2.com  
+   +----------------------------------+
+L  | php      || php      || ...      |   <----- Containers are the
+O  | -------- || -------- || -------- |          same local & remote.
+C  | mariadb  || ...      ||          |
+A  | -------- || -------- || -------- |
+L  | nginx    ||          ||          |
+   | -------- || -------- || -------- |
+   | test     ||          ||          |
+   +----------------------------------+
+   | Docker (Docker Compose)          |
+   +---+------------------------------+
        ^
        |
        |
