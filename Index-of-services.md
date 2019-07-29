@@ -17,12 +17,12 @@
 <tr>
   <td>Drupal distribution</td>
   <td>
-    <a href="https://github.com/govCMS/govcms">GovCMS 7</a> &raquo; 
-    <a href="https://www.drupal.org/project/govcms">Drupal.org</a>
+    <a href="https://github.com/govCMS/govcms">GovCMS 7</a><br />
+    &raquo; <a href="https://www.drupal.org/project/govcms">Drupal.org</a>
   </td>
   <td>
-    <a href="https://github.com/govCMS/govcms8">GovCMS 8</a>  &raquo; 
-    <a href="https://www.drupal.org/project/govcms8">Drupal.org</a>
+    <a href="https://github.com/govCMS/govcms8">GovCMS 8</a><br />
+    &raquo; <a href="https://www.drupal.org/project/govcms8">Drupal.org</a>
   </td>
 </tr>
 <tr>
@@ -38,11 +38,11 @@
 <tr>
   <td>Docker</td>
   <td>
-    <a href="https://github.com/govcms/govcmslagoon">GovCMS Lagoon</a>
-     &raquo; <a href="https://hub.docker.com/u/govcmslagoon">hub.docker.org</a>
+    <a href="https://github.com/govcms/govcmslagoon">GovCMS Lagoon</a><br />
+     &raquo; <a href="https://hub.docker.com/u/govcmslagoon">Docker hub</a>
   </td>
   <td>
-    <a href="https://github.com/govcms/govcms8lagoon">GovCMS Lagoon 8</a>
+    <a href="https://github.com/govcms/govcms8lagoon">GovCMS Lagoon 8</a><br />
      &raquo; <a href="https://hub.docker.com/u/govcms8lagoon">Docker hub</a>
   </td>
 </tr>
