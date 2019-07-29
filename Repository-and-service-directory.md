@@ -17,11 +17,11 @@
 <tr>
   <td>Drupal distribution</td>
   <td>
-    <a href="https://github.com/govCMS/govcms">GovCMS 7</a>,
+    <a href="https://github.com/govCMS/govcms">GovCMS 7</a> &raquo; 
     <a href="https://www.drupal.org/project/govcms">Drupal.org</a>
   </td>
   <td>
-    <a href="https://github.com/govCMS/govcms8">GovCMS 8</a>,
+    <a href="https://github.com/govCMS/govcms8">GovCMS 8</a>  &raquo; 
     <a href="https://www.drupal.org/project/govcms8">Drupal.org</a>
   </td>
 </tr>
@@ -30,18 +30,18 @@
   <td>
   </td>
   <td>
-    <a href="">GovCMS Satis</a><br />
-    <a href="">Whitelist</a><br />
-    <a href="">Scaffold tools</a>
+    <a href="mailto:to@do.com">GovCMS Satis</a> (Source)<br />
+    <a href="mailto:to@do.com">Whitelist</a><br />
+    <a href="mailto:to@do.com">Scaffolding</a>
   </td>
 </tr>
 <tr>
   <td>Docker</td>
   <td>
-    <a href="">GovCMS Lagoon</a>
+    <a href="https://github.com/govcms/govcmslagoon">GovCMS Lagoon</a>
   </td>
   <td>
-    <a href="">GovCMS Lagoon 8</a>
+    <a href="https://github.com/govcms/govcms8lagoon">GovCMS Lagoon 8</a>
   </td>
 </tr>
 </table>
