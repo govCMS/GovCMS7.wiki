@@ -20,4 +20,8 @@ Yes, you can change your `docker-compose.yml` or your `Dockerfile.SERVICE` if yo
 
 You can host GovCMS distribution anywhere. (todo example of hosting and CI). Some advantages of hosting on the GovCMS platform are the helpdesk and the buying power around CDN services and DDOS protection.
 
+**Should we use dblog (watchdog) in production?**
 
+Best practice dictates the need to disable `dblog` module for performance reasons. So what if you don't have an alternative? You can enable dblog safely if you understand implications.
+
+If you turn on `dblog` manually in production, through the UI, it will be turned off on the next deploy - this will limit the long-term impact. Also, most of your pages are served from Akamai (CDN), and are not effected by whether `dblog` is on or off. When you enable `dblog`, you should be reviewing your log errors and fixing any issues that are apparent.
