@@ -22,6 +22,6 @@ You can host GovCMS distribution anywhere. (todo example of hosting and CI). Som
 
 **Should we use dblog (watchdog) in production?**
 
-Best practice dictates the need to disable `dblog` module for performance reasons. So what if you don't have an alternative? You can enable dblog safely if you understand implications.
+Best practice dictates the need to disable `dblog` module for performance reasons. So what if you don't have an alternative? You can enable dblog safely if you understand the implications.
 
-If you turn on `dblog` manually in production, through the UI, it will be turned off on the next deploy - this will limit the long-term impact. Also, most of your pages are served from Akamai (CDN), and are not effected by whether `dblog` is on or off. When you enable `dblog`, you should be reviewing your log errors and fixing any issues that are apparent.
+If you turn on `dblog` manually in production, through the UI, it will be turned off on the next deploy - this will limit the long-term impact. Also, most of your pages are served from Akamai (CDN), and are not effected by whether `dblog` is on or off. When you enable `dblog`, you should be reviewing your log errors and fixing any issues that are apparent. If you need to leave the module on, please clear out log messages periodically.
