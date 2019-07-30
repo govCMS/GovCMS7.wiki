@@ -7,7 +7,7 @@ Welcome to the GovCMS developer wiki. This is a community maintained wiki which 
 ## Guide to maintaining this wiki
 
 * Avoid duplication, use links to existing material.
-* Avoid writing in the 1st as it implies the GovCMS team is speaking.
+* Avoid writing in the 1st person as it implies the GovCMS team is speaking.
 * Try to use existing top-level sections.
 * Imagine the reader has basic working knowledge of Docker, Lagoon, IRAP, and other acronyms.
 * Where practical, please use http://asciiflow.com to draw diagrams.
