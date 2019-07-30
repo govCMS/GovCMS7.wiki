@@ -68,7 +68,7 @@ M  |   l------------>   OpenShift (Kubernetes, Docker images)     |
 
 ### OpenShift (https://www.openshift.com/learn/what-is-openshift)  
 
-OpenShift is a security-focussed open source container application platform based on top of Docker containers, and is a tool to automate the build, deployment, and management of enterprise applications on Kubernetes. The OpenShift Container Platform is supported and maintained by RedHat, providing stability for version upgrades as well as managing any security patches.
+OpenShift is a security-focused open source container application platform based on top of Docker containers, and is a tool to automate the build, deployment, and management of enterprise applications on Kubernetes. The OpenShift Container Platform is supported and maintained by RedHat, providing stability for version upgrades as well as managing any security patches.
 
 ### Kubernetes (https://kubernetes.io)
 
