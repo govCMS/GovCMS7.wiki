@@ -72,11 +72,11 @@ GovCMS allows you to deploy code using git, with a `git push` or through a Gitla
 
 GovCMS platform allows you to create a new environment by creating a special "feature branch" in Git. By default, this would happen if you created a branch called `feature/some-thing`. How does this site get built? The three steps below relate to the diagram.
 
-1. The *code* is based on the Git branch. This actually could be any branch but in most cases it will be `master` (Production).
+1. The **code** is based on the Git branch. This actually could be any branch but in most cases it will be `master` (Production).
 
-2. The database is a copy of the production database. This means that you get the latest *content* from production.
+2. The database is a copy of the production database. This means that you get the latest **content** from production.
 
-3. In step #2, because the database was copied, the new site starts with the same *config* as production. However the last step is to "import" the config from whatever is in the code. 
+3. In step #2, because the database was copied, the new site starts with the same **config** as production. However the last step is to "import" the config from whatever is in the code. 
  
 ```
    Production                        New environment
