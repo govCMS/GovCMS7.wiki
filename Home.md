@@ -24,13 +24,13 @@ List of READMEs in scope:
 | - | - | - |
 | govCMS/govcms8_uikit_starter | [readme](https://github.com/govCMS/govcms8_uikit_starter/blob/8.x-1.x/README.md), no wiki | No change |
 | govCMS/govcms | [readme](https://github.com/govCMS/govCMS/blob/7.x-3.x/README.md) | rationalise README, Wiki is this wiki |
-| govCMS/govcms8 | [readme](https://github.com/govCMS/govCMS8/blob/1.x/README.md), [wiki](https://github.com/govCMS/govCMS8/wiki) | rationalise README, Wiki already merged |
-| govCMS/govcms7-scaffold | [readme](https://github.com/govCMS/govcms7-scaffold/blob/1.x/README.md), no wiki | rationalise README |
-| govCMS/govcms7-scaffold-paas | [readme](https://github.com/govCMS/govcms7-scaffold-paas/blob/1.x/README.md), no wiki | rationalise README |
-| govCMS/govcms8-scaffold | [readme](https://github.com/govCMS/govcms8-scaffold/blob/1.x/README.md), no wiki | rationalise README |
-| govCMS/govcms8-scaffold-paas | [readme](https://github.com/govCMS/govcms8-scaffold-paas/blob/1.x/README.md), no wiki | rationalise README |
-| govCMS/govcmslagoon | [docs](https://github.com/govCMS/govcmslagoon/blob/1.x/README.md), no wiki | No plan |
-| govCMS/govcms8lagoon | [docs](https://github.com/govCMS/govcms8lagoon/blob/1.x/README.md), no wiki | No plan |
+| govCMS/govcms8 | [readme](https://github.com/govCMS/govCMS8/blob/master/README.md), [wiki](https://github.com/govCMS/govCMS8/wiki) | rationalise README, Wiki already merged |
+| govCMS/govcms7-scaffold | [readme](https://github.com/govCMS/govcms7-scaffold/blob/master/README.md), no wiki | rationalise README |
+| govCMS/govcms7-scaffold-paas | [readme](https://github.com/govCMS/govcms7-scaffold-paas/blob/master/README.md), no wiki | rationalise README |
+| govCMS/govcms8-scaffold | [readme](https://github.com/govCMS/govcms8-scaffold/blob/master/README.md), no wiki | rationalise README |
+| govCMS/govcms8-scaffold-paas | [readme](https://github.com/govCMS/govcms8-scaffold-paas/blob/master/README.md), no wiki | rationalise README |
+| govCMS/govcmslagoon | [readme](https://github.com/govCMS/govcmslagoon/blob/master/README.md), no wiki | No plan |
+| govCMS/govcms8lagoon | [readma](https://github.com/govCMS/govcms8lagoon/blob/master/README.md), no wiki | No plan |
 
 
 
