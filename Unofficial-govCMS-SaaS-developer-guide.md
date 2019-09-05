@@ -408,7 +408,7 @@ To stop your containers for later use, run:
 To start them again later, run:
 
     Mac/Linux:  ahoy restart
-    Windows:    docker-compose up -d
+    Windows:    docker-compose start
 
 When the containers are stopped, you can safely shut down your computer without losing work.  
 
