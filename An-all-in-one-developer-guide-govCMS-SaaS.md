@@ -1,6 +1,6 @@
 **If this material is printed, it is a copy of the "An all-in-one developer guide govCMS SaaS" on the [GovCMS Wiki] (https://github.com/govCMS/govCMS/wiki). Please update the wiki if you have any corrections or improvements.**
 
-# govCMS SaaS project
+# GovCMS SaaS project
 
 **Current as of 21 February 2019.**
 
