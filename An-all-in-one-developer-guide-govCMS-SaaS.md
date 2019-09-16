@@ -188,7 +188,7 @@ You can check what is running on these ports with:
         Mac/Linux:  ahoy up
         Windows:    docker-compose up -d; docker-compose exec -T cli govcms-deploy
 
-    The `govcms-deploy` command enables the `stage_file_proxy` module from witin the `cli` container.
+    The `govcms-deploy` command enables the `stage_file_proxy` module from within the `cli` container.
 
 4. Install the GovCMS Drupal profile via Drush into the new website container (this container is known as 'test'):
 
