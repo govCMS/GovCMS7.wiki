@@ -16,7 +16,7 @@ Welcome to the GovCMS developer wiki. This is a community maintained wiki which 
 
 ## *Meta* - migrating content from READMEs
 
-It is currently hard to update READMEs in git repos due to governance. Additionally, docs are being duplicated via the use of scaffolds and such. The plan is to move how-to's out of READMEs and into this wiki, and make some other wikis redundant.
+It is currently hard to update documentation when it's stored in READMEs in git repos. Pull requests and code reviews aren't needed for instructions. Additionally, docs are being duplicated via the use of scaffolds and such. The plan is to move how-to's out of READMEs and into this wiki, and make some other wikis redundant.
 
 List of READMEs in scope:
 
