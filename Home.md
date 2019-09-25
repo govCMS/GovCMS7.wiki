@@ -10,7 +10,7 @@ During 2019, you can contact [Simon Hobbs](mailto:simon@hobbs.id.au) if there ar
 
 - [What this guide is for](#what-this-guide-is-for)
 - [Wiki/Documentation principles](#wikidocumentation-principles)
-- [Get started: What do you want to do](#get-started--What-do-you-want-to-do)
+- [Get started: What do you want to do](#get-started-what-do-you-want-to-do)
 - [Migrating content from READMEs](#meta---migrating-content-from-readmes)
 
 
