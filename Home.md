@@ -1,22 +1,77 @@
 # GovCMS Developer Wiki
 
-## Introduction
+Welcome to the GovCMS developer wiki. This is a community maintained wiki which is curated by the GovCMS team at the Department of Finance. The goal is to use clear language, useful overviews, and supplement this with links to other resources.
 
-Welcome to the GovCMS developer wiki. This is a community maintained wiki which is curated by the GovCMS team at the Department of Finance. This wiki is focussed on developers and site builders who are getting started with GovCMS. The goal is to use clear language, useful overviews, and supplement this with links to other resources. 
+During 2019, you can contact [Simon Hobbs](mailto:simon@hobbs.id.au) if there are serious issues with accuracy or structure in the documentation.
 
-## Guide to maintaining this wiki
+## On this page
 
-* Avoid duplication, use links to existing material.
-* Avoid writing in the 1st person as it implies the GovCMS team is speaking.
-* Try to use existing top-level sections.
-* Imagine the reader has basic working knowledge of Docker, Lagoon, IRAP, and other acronyms.
-* Where practical, please use http://asciiflow.com to draw diagrams.
-* Feel free to use the [Scratchpad](https://github.com/govCMS/govCMS/wiki/_Scratch-pad) for incoming material or questions.
-* During 2019, you can ping [Si](mailto:simon@hobbs.id.au) if there are serious issues with accuracy or structure.
+- [What this guide is for](#what-this-guide-is-for)
+- [Wiki/Documentation principles](#wikidocumentation-principles)
+- [Getting started](#getting-started)
+- [Migrating content from READMEs](#meta---migrating-content-from-readmes)
+
+
+## What this guide is for
+
+**What you can find here**
+
+ - A overview of the various systems that form govCMS
+ - A detailed technical breakdown of how govCMS works, aimed mainly at developers
+ - Clear examples of how to use it on Windows, Linux and Mac OS
+ - A clear guide to start developing your own projects with it, including setting up local development sites
+ - Troubleshooting information for common issues
+
+**What you won't find here**
+
+ - The documentation of the various open-source projets that govCMS uses, like Docker, Lagoon, Ahoy, Kubernetes etc. This isn't a replacement or duplicate of their doco, but we do include [links to where some of it lives](https://github.com/govCMS/govCMS/wiki/1.0-GovCMS-Platform#services)
+ - Sales information relating to the govCMS offerings - [see the govCMS website for that stuff](https://www.govcms.gov.au/).
+
+
+## Wiki/Documentation principles
+
+1. **Anyone can update it**. If something doesn't work or make sense, [edit the page](https://github.com/govCMS/govCMS/wiki/Home/_edit) or [lodge an issue](https://github.com/govCMS/govCMS/issues) so everyone is aware of it!
+2. **Write for where the developers are.** If you're reading this, it's probably because you either want to understand how govCMS works, start using it, or got stuck using it and need help. Everyone has different levels of experience and knowledge, and often work with different software and operating systems. Assume they're not using yours. 
+3. **Don't just talk. Show.** Include _thorough, realistic_ examples of things in action wherever possible. Basically the polar opposite of [Git's doco](https://git-scm.com/docs/git-branch)
+4. **Provide copy-paste-ready samples**. This lets everyone get on with it with minimal friction, and lets users see it work as intended
+5. **Include links whenever it's relevant**. It's not enough to link once at the top of the page, provide the right information when contextually appropriate
+6. **Try to use existing top-level sections.** Consider where your changes will fit into the bigger picture - do they relate to existing sections, or are they significant enough to warrant another?
+7. **When using acronyms, include the full text at least once in a page**. Seriously, why the face (wtf)?
+
+
+### Handy documentation tools
+
+Where practical, please use http://asciiflow.com to draw diagrams.
+
+Feel free to use the [Scratchpad](https://github.com/govCMS/govCMS/wiki/_Scratch-pad) for incoming material or questions.
+
+
+## Getting started
+
+What best describes your situtation?
+
+### I want to learn what govCMS is and how it works
+
+Better start with the ['How it works' section of the govCMS website](https://www.govcms.gov.au/how-it-works), then come back here for greater detail.
+
+### I'm a developer/sitebuilder/enthusiast, and I want to start a new project using govCMS
+
+If you're comfortable you understand how govCMS works, [read over the Developer Guide](https://github.com/govCMS/govCMS/wiki/An-all-in-one-developer-guide-govCMS-SaaS) for how to get a project started.
+
+### I'm already using govCMS, but got stuck and need help!
+
+There's a few places you can go:
+
+- Check out the [Developer Guide](https://github.com/govCMS/govCMS/wiki/An-all-in-one-developer-guide-govCMS-SaaS), in particular the [Known issues and workarounds](https://github.com/govCMS/govCMS/wiki/An-all-in-one-developer-guide-govCMS-SaaS#known-issues-and-workarounds) section
+- See if [someone else has already encountered your issue](https://github.com/govCMS/govCMS/wiki/0.1-Finding-resources#user-content-communication-channels), and if a solution has been found
+- If you're a SaaS/PaaS customer, you can [lodge a support ticket](https://www.govcms.support/support/login).
+
 
 ## *Meta* - migrating content from READMEs
 
 It is currently hard to update documentation when it's stored in READMEs in git repos. Pull requests and code reviews aren't needed for instructions. Additionally, docs are being duplicated via the use of scaffolds and such. The plan is to move how-to's out of READMEs and into this wiki, and make some other wikis redundant.
+
+During 2019, you can contact [Simon Hobbs](mailto:simon@hobbs.id.au) if there are serious issues with accuracy or structure in the documentation.
 
 List of READMEs in scope:
 
@@ -31,7 +86,4 @@ List of READMEs in scope:
 | govCMS/govcms8-scaffold-paas | [readme](https://github.com/govCMS/govcms8-scaffold-paas/blob/master/README.md), no wiki | rationalise README |
 | govCMS/govcmslagoon | [readme](https://github.com/govCMS/govcmslagoon/blob/master/README.md), no wiki | No plan |
 | govCMS/govcms8lagoon | [readma](https://github.com/govCMS/govcms8lagoon/blob/master/README.md), no wiki | No plan |
-
-
-
 
