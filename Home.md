@@ -6,6 +6,7 @@ Welcome to the GovCMS developer wiki. This is a community maintained wiki which 
 
 During 2019, you can contact [Simon Hobbs](mailto:simon@hobbs.id.au) if there are serious issues with accuracy or structure in the documentation.
 
+
 ## On this page
 
 - [What this guide is for](#what-this-guide-is-for)
@@ -34,14 +35,14 @@ During 2019, you can contact [Simon Hobbs](mailto:simon@hobbs.id.au) if there ar
 
 Good doco saves lives. Here's how you can help make this resource useful for everyone:
 
-1. **Anyone can update it**. If something doesn't work or make sense, [edit the page](https://github.com/govCMS/govCMS/wiki/Home/_edit) or [lodge an issue](https://github.com/govCMS/govCMS/issues) so everyone is aware of it. If you know the answer, share the answer. We'd share it with you. 
-2. **Write for where the developers are.** If you're reading this, it's probably because you either want to understand how govCMS works, start using it, or got stuck using it and need help. Everyone has different levels of experience and knowledge, and often work with different software and operating systems. Assume they're not using yours. 
-3. **Don't just talk. Show.** Include _thorough, realistic_ examples of things in action wherever possible. Basically the polar opposite of [Git's doco](https://git-scm.com/docs/git-branch).
+1. **Anyone can update it**. If you know the answer, share the answer! We'd share it with you. Likewise, if something doesn't work or make sense, [edit the page](https://github.com/govCMS/govCMS/wiki/Home/_edit) or [lodge an issue](https://github.com/govCMS/govCMS/issues) so everyone is aware of it. 
+2. **Write for where the developers are**. If you're reading this, it's probably because you either want to understand how govCMS works, start using it, or got stuck using it and need help. Everyone has different levels of experience and knowledge, and often work with different software and operating systems. Assume they're not using yours. 
+3. **Don't just talk. Show**. Include _thorough, realistic_ examples of things in action wherever possible. Basically the polar opposite of [Git's doco](https://git-scm.com/docs/git-branch).
 4. **Provide copy-paste-ready samples**. This lets everyone get on with it with minimal friction, and lets users see it work as intended.
 5. **Include links whenever it's relevant**. It's not always enough to link once at the top of the page. Provide the right information whenever contextually appropriate
-6. **Try to use existing top-level sections.** Consider where your changes will fit into the bigger picture - do they relate to existing sections, or are they significant enough to warrant another?
+6. **Try to use existing top-level sections**. Consider where your changes will fit into the bigger picture - do they relate to existing sections, or are they significant enough to warrant another?
 7. **When using acronyms, include the full text at least once on each page**. Seriously, why the face (wtf)?
-8. **Perhaps most importantly, get it peer reviewed!** Ask someone unfamiliar with it to read it and see if it makes sense. When including examples or instructions, always ask someone to try and follow them from start to finish - you'd be amazed what can get missed.
+8. **Perhaps most importantly, get it peer reviewed**! Ask someone unfamiliar with it to read it and see if it makes sense. When including examples or instructions, always ask someone to try and follow them _from start to finish_ - you'd be amazed what can get missed.
 
 
 ### Handy documentation tools
@@ -63,22 +64,25 @@ Feel free to use the [Scratchpad](https://github.com/govCMS/govCMS/wiki/_Scratch
 
  - **I have an existing website, and want to...**
 
-     * migrate it into govCMS SaaS
+    * migrate it into govCMS SaaS
 
-       @TODO link to forklift process?
+       @TODO: link to forklift process?
 
-     * migrate it into PaaS
+    * migrate it into govCMS PaaS
 
-       @TODO
+       @TODO: link to migration process
 
- - **I'm already using govCMS, but got stuck and need help!**
+ - **I'm already using govCMS to host my website, but got stuck and need help!**
 
     There's a few places you can go:
 
-     * Check out the [Developer Guide](https://github.com/govCMS/govCMS/wiki/An-all-in-one-developer-guide-govCMS-SaaS), in particular the [Known issues and workarounds](https://github.com/govCMS/govCMS/wiki/An-all-in-one-developer-guide-govCMS-SaaS#known-issues-and-workarounds) section
-     * See if [someone else has already encountered your issue](https://github.com/govCMS/govCMS/wiki/0.1-Finding-resources#user-content-communication-channels), and if a solution has been found
-     * If you're a SaaS/PaaS customer, you can [lodge a support ticket](https://www.govcms.support/support/login).
+    * Check out the [Developer Guide](https://github.com/govCMS/govCMS/wiki/An-all-in-one-developer-guide-govCMS-SaaS), in particular the [Known issues and workarounds](https://github.com/govCMS/govCMS/wiki/An-all-in-one-developer-guide-govCMS-SaaS#known-issues-and-workarounds) section
+    * See if [someone else has already encountered your issue](https://github.com/govCMS/govCMS/wiki/0.1-Finding-resources#user-content-communication-channels), and if a solution has been found
+    * If you're a SaaS/PaaS customer, you can [lodge a support ticket](https://www.govcms.support/support/login).
 
+ - **I'm managing a project that uses govCMS, and want to know more about governance and security**
+
+    @TODO: Here's where to get information about govCMS's security
 
 ## *Meta* - migrating content from READMEs
 
