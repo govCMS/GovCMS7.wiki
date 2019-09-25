@@ -2,7 +2,7 @@
 
 Welcome to the GovCMS developer wiki. This is a community maintained wiki which is curated by the GovCMS team at the Department of Finance. The goal is to use clear language, useful overviews, and supplement this with links to other resources.
 
-**_Important: this documentation is currently being re-written, and some sections may be incomplete or incorrect. If something doesn't make sense or is plain wrong, either fix it or [lodge an issue so it can be addressed for everyone](https://github.com/govCMS/govCMS/issues)._**
+**_Important: this documentation is currently being re-written, and some sections may be incomplete or incorrect. If something doesn't make sense or is plain wrong, either fix it or [lodge an issue so it can be addressed for everyone](https://github.com/govCMS/govCMS/issues). Items marked with '@TODO' may already exist somewhere in this guide, but might need re-writing._**
 
 During 2019, you can contact [Simon Hobbs](mailto:simon@hobbs.id.au) if there are serious issues with accuracy or structure in the documentation.
 
@@ -19,10 +19,10 @@ During 2019, you can contact [Simon Hobbs](mailto:simon@hobbs.id.au) if there ar
 **What you can find here**
 
  - A overview of the various systems that form govCMS
- - A detailed technical breakdown of how govCMS works, aimed mainly at developers
- - Clear examples of how to use it on Windows, Linux and Mac OS
- - A clear guide to start developing your own projects with it, including setting up local development sites
- - Troubleshooting information for common issues
+ - @TODO: A detailed technical breakdown of how govCMS works, aimed mainly at developers
+ - @TODO: Clear examples of how to use it on Windows, Linux and Mac OS
+ - @TODO: A clear guide to start developing your own projects with it, including setting up local development sites
+ - @TODO: Troubleshooting information for common issues
 
 **What you won't find here**
 
