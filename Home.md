@@ -39,6 +39,7 @@ During 2019, you can contact [Simon Hobbs](mailto:simon@hobbs.id.au) if there ar
 5. **Include links whenever it's relevant**. It's not always enough to link once at the top of the page, provide the right information whenever contextually appropriate
 6. **Try to use existing top-level sections.** Consider where your changes will fit into the bigger picture - do they relate to existing sections, or are they significant enough to warrant another?
 7. **When using acronyms, include the full text at least once on each page**. Seriously, why the face (wtf)?
+8. **Perhaps most importantly, get it peer reviewed!** Ask someone unfamiliar with it to read it and see if it makes sense. When including examples or instructions, always ask someone to try and follow them from start to finish - you'd be amazed what can get missed.
 
 
 ### Handy documentation tools
