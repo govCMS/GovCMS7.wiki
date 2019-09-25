@@ -2,6 +2,8 @@
 
 Welcome to the GovCMS developer wiki. This is a community maintained wiki which is curated by the GovCMS team at the Department of Finance. The goal is to use clear language, useful overviews, and supplement this with links to other resources.
 
+**_Important: this documentation is currently being re-written, and some sections may be incomplete or incorrect. If something doesn't make sense or is plain wrong, either fix it or [lodge an issue so it can be addressed for everyone](https://github.com/govCMS/govCMS/issues)._**
+
 During 2019, you can contact [Simon Hobbs](mailto:simon@hobbs.id.au) if there are serious issues with accuracy or structure in the documentation.
 
 ## On this page
@@ -25,7 +27,7 @@ During 2019, you can contact [Simon Hobbs](mailto:simon@hobbs.id.au) if there ar
 **What you won't find here**
 
  - The documentation of the various open-source projets that govCMS uses, like Docker, Lagoon, Ahoy, Kubernetes etc. This isn't a replacement or duplicate of their doco, but we do include [links to where some of it lives](https://github.com/govCMS/govCMS/wiki/1.0-GovCMS-Platform#services)
- - Sales information relating to the govCMS offerings - [see the govCMS website for that stuff](https://www.govcms.gov.au/).
+ - Sales information relating to the govCMS offerings - [see the govCMS website for that stuff](https://www.govcms.gov.au).
 
 
 ## Wiki/Documentation principles
@@ -36,7 +38,7 @@ During 2019, you can contact [Simon Hobbs](mailto:simon@hobbs.id.au) if there ar
 4. **Provide copy-paste-ready samples**. This lets everyone get on with it with minimal friction, and lets users see it work as intended
 5. **Include links whenever it's relevant**. It's not enough to link once at the top of the page, provide the right information when contextually appropriate
 6. **Try to use existing top-level sections.** Consider where your changes will fit into the bigger picture - do they relate to existing sections, or are they significant enough to warrant another?
-7. **When using acronyms, include the full text at least once in a page**. Seriously, why the face (wtf)?
+7. **When using acronyms, include the full text at least once on each page**. Seriously, why the face (wtf)?
 
 
 ### Handy documentation tools
