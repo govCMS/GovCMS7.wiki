@@ -32,6 +32,8 @@ During 2019, you can contact [Simon Hobbs](mailto:simon@hobbs.id.au) if there ar
 
 ## Wiki/Documentation principles
 
+Good doco saves lives. Here's how you can help make this resource useful for everyone:
+
 1. **Anyone can update it**. If something doesn't work or make sense, [edit the page](https://github.com/govCMS/govCMS/wiki/Home/_edit) or [lodge an issue](https://github.com/govCMS/govCMS/issues) so everyone is aware of it!
 2. **Write for where the developers are.** If you're reading this, it's probably because you either want to understand how govCMS works, start using it, or got stuck using it and need help. Everyone has different levels of experience and knowledge, and often work with different software and operating systems. Assume they're not using yours. 
 3. **Don't just talk. Show.** Include _thorough, realistic_ examples of things in action wherever possible. Basically the polar opposite of [Git's doco](https://git-scm.com/docs/git-branch).
