@@ -10,7 +10,7 @@ During 2019, you can contact [Simon Hobbs](mailto:simon@hobbs.id.au) if there ar
 
 - [What this guide is for](#what-this-guide-is-for)
 - [Wiki/Documentation principles](#wikidocumentation-principles)
-- [Getting started](#getting-started)
+- [Get started: What do you want to do](#get-started--What-do-you-want-to-do)
 - [Migrating content from READMEs](#meta---migrating-content-from-readmes)
 
 
@@ -51,25 +51,33 @@ Where practical, please use http://asciiflow.com to draw diagrams.
 Feel free to use the [Scratchpad](https://github.com/govCMS/govCMS/wiki/_Scratch-pad) for incoming material or questions.
 
 
-## Getting started
+## Get started: What do you want to do?
 
-What best describes your situtation?
+ - **I want to learn what govCMS is and how it works**
 
-### I want to learn what govCMS is and how it works
+    Better start with the ['How it works' section of the govCMS website](https://www.govcms.gov.au/how-it-works), then come back here for greater detail.
 
-Better start with the ['How it works' section of the govCMS website](https://www.govcms.gov.au/how-it-works), then come back here for greater detail.
+ - **I want to build a new website using govCMS**
 
-### I'm a developer/sitebuilder/enthusiast, and I want to start a new project using govCMS
+    If you're comfortable you understand how govCMS works, [read over the Developer Guide](https://github.com/govCMS/govCMS/wiki/An-all-in-one-developer-guide-govCMS-SaaS) for how to get a project started.
 
-If you're comfortable you understand how govCMS works, [read over the Developer Guide](https://github.com/govCMS/govCMS/wiki/An-all-in-one-developer-guide-govCMS-SaaS) for how to get a project started.
+ - **I have an existing website, and want to...**
 
-### I'm already using govCMS, but got stuck and need help!
+     * migrate it into govCMS SaaS
 
-There's a few places you can go:
+       @TODO link to forklift process?
 
-- Check out the [Developer Guide](https://github.com/govCMS/govCMS/wiki/An-all-in-one-developer-guide-govCMS-SaaS), in particular the [Known issues and workarounds](https://github.com/govCMS/govCMS/wiki/An-all-in-one-developer-guide-govCMS-SaaS#known-issues-and-workarounds) section
-- See if [someone else has already encountered your issue](https://github.com/govCMS/govCMS/wiki/0.1-Finding-resources#user-content-communication-channels), and if a solution has been found
-- If you're a SaaS/PaaS customer, you can [lodge a support ticket](https://www.govcms.support/support/login).
+     * migrate it into PaaS
+
+       @TODO
+
+ - **I'm already using govCMS, but got stuck and need help!**
+
+    There's a few places you can go:
+
+     * Check out the [Developer Guide](https://github.com/govCMS/govCMS/wiki/An-all-in-one-developer-guide-govCMS-SaaS), in particular the [Known issues and workarounds](https://github.com/govCMS/govCMS/wiki/An-all-in-one-developer-guide-govCMS-SaaS#known-issues-and-workarounds) section
+     * See if [someone else has already encountered your issue](https://github.com/govCMS/govCMS/wiki/0.1-Finding-resources#user-content-communication-channels), and if a solution has been found
+     * If you're a SaaS/PaaS customer, you can [lodge a support ticket](https://www.govcms.support/support/login).
 
 
 ## *Meta* - migrating content from READMEs
