@@ -1,63 +1,81 @@
-This is a collection of issues encountered by govCMS users, and the ways they either got around them or died trying. If you've hit a problem you don't see here, add it in!
+This is a collection of issues encountered by govCMS users, and the ways they either got around them or died trying. If you've hit a problem you don't see here, [add it in](https://github.com/govCMS/govCMS/wiki/Troubleshooting/_edit)! Be sure to include a paste of your error messages, so users can find theirs on this page.
 
 
-## Can't login (and ahoy login / docker-compose exec -T test drush uli failing)
+## Can't login to my new local govCMS site
 
-You can generate a new password with drush with:
+GovCMS installs with a single-use login for the admin user, but refuses to allow setting a new password when propmted. 
 
-```bash
-docker-compose exec -T test drush user:password exampleusername "examplepassword"
+Running `ahoy login` or `docker-compose exec -T test drush uli` may fail with the error `Password may only be changed in 24 hours from the last change`.
+
+To fix it, reset the admin user password via Drush:
+
+```
+Mac/Linux:  ahoy drush upwd admin --password='${your-new-password}'
+Windows:    docker-compose exec -T test drush upwd admin --password='${your-new-password}'
 ```
 
-## Images not showing up on site
-Enable stage file proxy module
+## Images don't appear up on my local site
 
-## 'No input file specified'
+If you've imported a website, it's normal not to include the entire filebase as this won't be tracked in the website's Git repository (unless you're clinically insane).
 
-```bash
-docker-compose down
-```
-uncomment line 31 of .env file
-```bash
-docker-compose up -d
-```
+Freshly imported sites will only include the database and tracked codebase, so images won't be there. 
 
-## Custom theme not showing up
+The [fix for this is detailed in the SaaS Developer Guide](https://github.com/govCMS/govCMS/wiki/An-all-in-one-developer-guide-govCMS-SaaS#to-set-up-stage-file-proxy).
 
-### Issue
-Git cloned my sub theme into theme directory but it wouldn't show up under Admin > Appearnences. I checked all files were correct, flushed cache, etc but no luck.
+## Browser shows '`No input file specified`' error when visitig project's URL
 
-### Solution
+This normally indicates that there is no website living inside your project. 
 
-Reset Docker Desktop sharing permission (as my window password had been updated)
-```bash
-docker-compose stop
-docker-compose up -d
-```
-Flush cache
+e.g When first running the `govcms7-scaffold-paas` project containers, and visiting `http://govms7-paas.docker.amazee.io`, this error will appear in the browser as the `/docroot/` folder doesn't contain a website, so the server doesnt' know what to serve.
 
-## Theme not rendering at all
+To fix this, either:
 
-### Issue
-Theme was not rendering at all and various error messages regarding files were being displayed
+1. Add a copy of Drupal (new site or existing site) into `/docroot`; OR
+2. Run `docker-compose down`, then uncomment `line 31` of `.env` file and run `docker-compose up -d`
 
-### Solution
-sites/default/files/tmp folder was missing
+
+## Custom theme not appearing in browser
+
+If you've added a sub theme into your website's `theme` directory, but it isn't show up under `Admin > Appearances`, it may be a permissions issue preventing Docker from accessing the new files.
+
+The fix is to:
+
+1. Reset Docker Desktop to inherit and sharing permission changes:
+
+    ```
+    docker-compose stop
+    docker-compose up -d
+    ```
+2. Then flush all your website caches:
+
+    `docker-compose exec -T test drush cc all` or `ahoy drush cc all`
+
+## No theme is rendering at all, just plain text on a white screen and errors about files!
+
+This is normally caused by a missing `tmp` directory. To fix it, create a new directory called `tmp` under `sites/default/files` (or wherever you have Drupal set to store it's temporary files).
 
 ## Docker pull failing
 
-### Issue
+### Error shown in command line
+
+``` 
 Using default tag: latest
 Error response from daemon: Get https://gitlab-registry-production.govcms.amazee.io/v2/sandbox/_site_name_/mariadb-drupal-data/manifests/latest: unauthorized: HTTP Basic: Access denied
-
-### Solution
-```bash
- docker login gitlab-registry-production.govcms.amazee.io
 ```
+
+This is normally caused by not being logged into the GitLab registry where the images live. To fix it, log in with:
+
+`docker login gitlab-registry-production.govcms.amazee.io`
+
 Enter username (e.g. email address)
 Enter password (e.g. Personal Access Token)
 
-## Pygmy up failing
+If you don't have a Personal Access Token (PAT), you may not have a GitLab account set up with GovCMS. GovCMS runs their own hosted instance of GitLab, which is separate from https://www.gitlab.com 
+
+## `pygmy up` failing
+
+
+
 
 ### MAC
 
