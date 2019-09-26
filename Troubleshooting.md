@@ -1,5 +1,18 @@
 This is a collection of issues encountered by govCMS users, and the ways they either got around them or died trying. If you've hit a problem you don't see here, [add it in](https://github.com/govCMS/govCMS/wiki/Troubleshooting/_edit)! Be sure to include a paste of your error messages, so users can find theirs on this page.
 
+- [Can't login to my new local govCMS site](#can-t-login-to-my-new-local-govcms-site)
+- [Images don't appear up on my local site](#images-don-t-appear-up-on-my-local-site)
+- [Browser shows '`No input file specified`' error when visitig project's URL](#browser-shows---no-input-file-specified---error-when-visitig-project-s-url)
+- [Custom theme not appearing in browser](#custom-theme-not-appearing-in-browser)
+- [No theme is rendering at all, just plain text on a white screen and errors about files!](#no-theme-is-rendering-at-all--just-plain-text-on-a-white-screen-and-errors-about-files-)
+- [Docker pull failing](#docker-pull-failing)
+- [`pygmy up` failing](#-pygmy-up--failing)
+- [`docker login` failing](#-docker-login--failing)
+- [`docker-compose up` not working](#-docker-compose-up--not-working)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+
 
 ## Can't login to my new local govCMS site
 
