@@ -39,10 +39,12 @@ Good doco saves lives. Here's how you can help make this resource useful for eve
 2. **Write for where the developers are**. If you're reading this, it's probably because you either want to understand how govCMS works, start using it, or got stuck using it and need help. Everyone has different levels of experience and knowledge, and often work with different software and operating systems. Assume they're not using yours. 
 3. **Don't just talk. Show**. Include _thorough, realistic_ examples of things in action wherever possible. Basically the polar opposite of [Git's doco](https://git-scm.com/docs/git-branch).
 4. **Provide copy-paste-ready samples**. This lets everyone get on with it with minimal friction, and lets users see it work as intended.
-5. **Include links whenever it's relevant**. It's not always enough to link once at the top of the page. Provide the right information whenever contextually appropriate
-6. **Try to use existing top-level sections**. Consider where your changes will fit into the bigger picture - do they relate to existing sections, or are they significant enough to warrant another?
+5. **Include reminders whenever it's relevant**. Don't rely on users remembering specific details from other docos. If something matters, mention it. Balance duplication with the right time and place. 
+6. **Write for Drupal 8 first** [Drupal 7 will be officially End Of Life (EOL)](https://www.drupal.org/psa-2019-02-25) in November 2021. This doesn't mean neglect Drupal 7, but do consider if your contributions will still make sense when D7 is not longer supported.
 7. **When using acronyms, include the full text at least once on each page**. Seriously, why the face (wtf)?
-8. **Perhaps most importantly, get it peer reviewed**! Ask someone unfamiliar with it to read it and see if it makes sense. When including examples or instructions, always ask someone to try and follow them _from start to finish_ - you'd be amazed what can get missed.
+8. **If a page is getting long, include a Table of Contents (TOC) or 'On this page' list**. This lets users quickly scan the page and get to the relevant bits faster.
+9. **Try to use existing top-level sections**. Consider where your changes will fit into the bigger picture - do they relate to existing sections, or are they significant enough to warrant another?.
+10. **Perhaps most importantly, get it peer reviewed**! Ask someone unfamiliar with it to read it and see if it makes sense. When including examples or instructions, always ask someone to try and follow them _from start to finish_ - you'd be amazed what can get missed.
 
 
 ### Handy documentation tools
@@ -76,8 +78,6 @@ Feel free to use the [Scratchpad](https://github.com/govCMS/govCMS/wiki/_Scratch
 
     There's a few places you can go:
 
-    * Check out the [Troubleshooting page](https://github.com/govCMS/govCMS/wiki/Troubleshooting)
-    * Check out the [Tips and tricks](https://github.com/govCMS/govCMS/wiki/Tips-and-tricks)
     * Check out the [Developer Guide](https://github.com/govCMS/govCMS/wiki/An-all-in-one-developer-guide-govCMS-SaaS), in particular the [Known issues and workarounds](https://github.com/govCMS/govCMS/wiki/An-all-in-one-developer-guide-govCMS-SaaS#known-issues-and-workarounds) section
     * See if [someone else has already encountered your issue](https://github.com/govCMS/govCMS/wiki/0.1-Finding-resources#user-content-communication-channels), and if a solution has been found
     * If you're a SaaS/PaaS customer, you can [lodge a support ticket](https://www.govcms.support/support/login).
@@ -88,9 +88,7 @@ Feel free to use the [Scratchpad](https://github.com/govCMS/govCMS/wiki/_Scratch
 
 ## *Meta* - migrating content from READMEs
 
-It is currently hard to update documentation when it's stored in READMEs in git repos. Pull requests and code reviews aren't needed for instructions. Additionally, docs are being duplicated via the use of scaffolds and such. 
-
-The plan is to move how-to's out of READMEs and into this wiki, and make some other wikis redundant.
+It is currently hard to update documentation when it's stored in READMEs in git repos. Pull requests and code reviews aren't needed for instructions. Additionally, docs are being duplicated via the use of scaffolds and such. The plan is to move how-to's out of READMEs and into this wiki, and make some other wikis redundant.
 
 During 2019, you can contact [Simon Hobbs](mailto:simon@hobbs.id.au) if there are serious issues with accuracy or structure in the documentation.
 
