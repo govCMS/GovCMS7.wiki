@@ -16,13 +16,27 @@ While anyone can create a new govCMS site via the official distro, importing a g
 
 When running commands listed in these instructions, anything wrapped in `${curly brackets like this}` represents a placeholder that you need to swap with your own information, so something like this:
 
-    cd ${my-project-name}
+```bash
+cd ${my-project-name}
+```
 
 would actually be run as:
 
-    cd  mygreatproject
+```bash
+cd  mygreatproject
+```
 
-**Be sure to read the '[Known issues and workarounds](#known-issues-and-workarounds)' section at the end of this document.**
+So this guide works for people of all operating systems, some commands are shown twice, with the Ahoy version appearing first: 
+
+```
+ahoy version:    ahoy nifty shortcut mycommand
+full version:    the entire command in its elongated and transparent glory
+```
+
+Ahoy can normally be used for MacOS and Linux, but the full versions should work for everyone.
+
+
+**Be sure to read the '[Known issues and workarounds](#known-issues-and-workarounds)' section at the end of this document.** You might also want to check out the [Troubleshooting page](https://github.com/govCMS/govCMS/wiki/Troubleshooting), it contains common errors and fixes.
 
 ## Contents
 
@@ -119,7 +133,9 @@ Check out the GitLab guides on:
 
 If using SSH, you can test and debug your connectivity with this: 
 
-    ssh -Tv git@projects.govcms.gov.au
+```bash
+ssh -Tv git@projects.govcms.gov.au
+```
 
 The first time you connect to a new Host, you may get a message like this. Just enter 'yes' to continue:
 
@@ -132,8 +148,17 @@ If you create a new SSH key pair, and they do NOT use the default SSH key names 
 
 Once you're all connected, navigate to wherever you want to keep the project and clone it down. This command will pull down the project and place it in a directory called '${project_name}':
 
-    SSH:    git clone git@projects.govcms.gov.au:${profile_name}/${project_name}.git ${project_name}
-    HTTPS:  git clone https://projects.govcms.gov.au/${profile_name}/${project_name}.git ${project_name}
+**SSH**
+
+```bash
+git clone git@projects.govcms.gov.au:${profile_name}/${project_name}.git ${project_name}
+```
+
+**HTTPS**
+
+```bash
+git clone https://projects.govcms.gov.au/${profile_name}/${project_name}.git ${project_name}
+```
 
 **Mac users only**
 
@@ -143,7 +168,9 @@ Confirm the project root path is in [Docker's file sharing config](https://docs.
 
 In addition to the project repo, also clone the `amazee-docker-windows` repo - this can live outside the project root.
 
-    git clone https://github.com/amazeeio/amazeeio-docker-windows amazee-docker-windows
+```bash
+git clone https://github.com/amazeeio/amazeeio-docker-windows amazee-docker-windows
+```
 
 This is a public repo, so you don't need a PAT to access it. Attempting to use an SSH version of the URL will fail too, unless you have an account on Amazee's GitHub profile.
 
@@ -155,8 +182,17 @@ If you do, you may need to change the port it runs on or turn it off. Windows us
 
 You can check what is running on these ports with:
 
-        Mac/Linux:  sudo lsof -i -P -n | grep LISTEN
-        Windows:    netstat -anb | findstr :80
+**Mac/Linux**
+
+```bash
+sudo lsof -i -P -n | grep LISTEN
+```
+
+**Windows**
+
+```bash
+netstat -anb | findstr :80
+```
 
 1. Ensure Docker is running. You can do this by running `docker container ps` in your command line. If you have to start it, it may take a while. 
 
@@ -164,56 +200,72 @@ You can check what is running on these ports with:
 
 2. Start the local network
 
-    **Mac/Linux users** 
+    **Mac/Linux** 
 
-        pygmy up
+    ```bash
+    pygmy up
+    ```
         
     Ubuntu 18 users may need to append `--no-resolver`
 
-    **Windows users** (This bit must be run from within the `amazee-docker-windows` root)
+    **Windows** (This bit must be run from within the `amazee-docker-windows` root)
 
 
     i. Create a new network for Docker. This only needs to be done once after Docker is installed, you can then start, stop, rebuild and destroy containers without setting up another:
     
-        docker network create amazeeio-network
+    ```bash
+    docker network create amazeeio-network
+    ```
     
     ii. Start up the `amazee-docker-windows` containers:
 
-        docker-compose up -d
+    ```bash
+    docker-compose up -d
+    ```
         
     If Docker throws an error, run `docker-compose restart` to reboot your containers. If that doesn't work, you may need to quit Docker altogether and run it as an Administrator. See the [Amazeeio GitHub profile](https://github.com/amazeeio/docs/blob/master/local_docker_development/troubleshooting.md) for help.
 
 3. Build and start the Docker containers (must be run from within the project root):
 
-        Mac/Linux:  ahoy up
-        Windows:    docker-compose up -d; docker-compose exec -T cli govcms-deploy
+    ```bash
+    ahoy up
+    docker-compose up -d; docker-compose exec -T cli govcms-deploy
+    ```
 
     The `govcms-deploy` command enables the `stage_file_proxy` module from within the `cli` container.
 
 4. Install the GovCMS Drupal profile via Drush into the new website container (this container is known as 'test'):
 
-        Mac/Linux:  ahoy install
-        Windows:    docker-compose exec -T test drush si -y govcms
+    ```bash
+    ahoy install
+    docker-compose exec -T test drush si -y govcms
+    ```
 
-    **Note**: This must be done before importing a backup of another site. 
+    **Note**: This must be done _before_ importing a backup of another site. 
 
 5. Update the user account password using Drush:
 
-        Mac/Linux:  ahoy drush upwd admin --password='${your-new-password}'
-        Windows:    docker-compose exec -T test drush upwd admin --password='${your-new-password}'
+    ```bash
+    ahoy drush upwd admin --password='${your-new-password}'
+    docker-compose exec -T test drush upwd admin --password='${your-new-password}'
+    ```
 
-6. Login to your newly-installed Drupal site using the domain this spits out (should be `${project_name}.docker.amazee.io`; the full URL prompts a password reset):
+6. Login to your newly-installed Drupal site using the domain this spits out (should be `${project_name}.docker.amazee.io`; using the full URL `login` spits out will prompt a password reset):
 
-        Mac/Linux:  ahoy login
-        Windows:    docker-compose exec -T test drush uli
+    ```bash
+    ahoy login
+    docker-compose exec -T test drush uli
+    ```
 
 
 
 ## Image updates
 Once your site is running correctly, you should check for updates to the images on which it runs regularly. To check for updates:
 
-        Mac/Linux:  ahoy pull
-        Windows:    docker image ls --format \"{{.Repository}}:{{.Tag}}\" | grep govcmslagoon/ | grep -v none | xargs -n1 docker pull | cat
+```bash
+ahoy pull
+docker image ls --format \"{{.Repository}}:{{.Tag}}\" | grep govcmslagoon/ | grep -v none | xargs -n1 docker pull | cat
+```
 
 If any updates are found, you'll need to rebuild your containers.
 
@@ -239,13 +291,17 @@ You can either import a local database file via Drush, or rest your fingers whil
 
 2. Navigate to the downloaded file location, and extract the MySQL container backup from the `tar` file:
 
-        tar -xf ${backup_name}.tar 
+    ```bash
+    tar -xf ${backup_name}.tar
+    ```
 
 3. Navigate to the project location, and import the database into the test container
 
 
-        Mac/Linux:  ahoy mysql-import ${path/to/my/local-database}.sql
-        Windows:    docker-compose exec test bash -c 'drush sql-drop' && docker-compose exec -T test bash -c 'drush sql-cli' < ${path/to/my/local-database}.sql
+    ```bash
+    ahoy mysql-import ${path/to/my/local-database}.sql
+    docker-compose exec test bash -c 'drush sql-drop' && docker-compose exec -T test bash -c 'drush sql-cli' < ${path/to/my/local-database}.sql
+    ```
 
     **Mac/Linux users**: If running `ahoy mysql-import` gives you an error, the command may not exist in your `.ahoy.yml` file. If this is the case, just run the `docker-compose` version of the command instead.
 
@@ -254,8 +310,10 @@ You can either import a local database file via Drush, or rest your fingers whil
     
 3. Flush the caches and refresh any asset locations
 
-        Mac/Linux:  ahoy drush cc all
-        Windows:    docker-compose exec -T drush cc all
+    ```bash
+    ahoy drush cc all
+    docker-compose exec -T drush cc all
+    ```
 
 
 #### Importing the latest backup of the current production website database from the GitLab Container Registry
@@ -268,7 +326,9 @@ To retrieve the live site's most revent database container backup:
 
 1. Log into the Docker Contianer Registry with your GitLab Personal Access Token (your account password won't work)
 
-        docker login gitlab-registry-production.govcms.amazee.io -u ${your GitLab login email} -p ${your Personal Access Token}
+    ```bash
+    docker login gitlab-registry-production.govcms.amazee.io -u ${your GitLab login email} -p ${your Personal Access Token}
+    ```
         
     **Windows users**: If you get an error, try prefixing the command above with `winpty `
 
@@ -276,25 +336,33 @@ To retrieve the live site's most revent database container backup:
 
     2.1 In the file `.env`, uncomment the last line:
         
-        MARIADB_DATA_IMAGE=gitlab-registry-production.govcms.amazee.io/${profile_name}/${project_name}/mariadb-drupal-data
+    ```bash
+    MARIADB_DATA_IMAGE=gitlab-registry-production.govcms.amazee.io/${profile_name}/${project_name}/mariadb-drupal-data
+    ```
 
     OR
 
     2.2 Manually download the image backup using:
 
-        docker pull gitlab-registry-production.govcms.amazee.io/${profile_name}/${project_name}/mariadb-drupal-data
+    ```bash
+    docker pull gitlab-registry-production.govcms.amazee.io/${profile_name}/${project_name}/mariadb-drupal-data
+    ```
 
 3. Rebuild the containers
 
-        Mac/Linux:  ahoy up
-        Windows:    docker-compose up -d --build
+    ```bash
+    ahoy up
+    docker-compose up -d --build
+    ```
 
 This will import the latest database backup image from the Amazee Docker Registry over the top of the existing site.
 
 If it works, your local site URL will load a copy of your prodution site. If this fails, you should just see a fresh govCMS site. If this happens, you can try manually pulling the latest database image backup, then rebuilding the containers:
 
-    docker pull gitlab-registry-production.govcms.amazee.io/${profile_name}/${project_name}/mariadb-drupal-data
-    docker-compose up -d --build
+```bash
+docker pull gitlab-registry-production.govcms.amazee.io/${profile_name}/${project_name}/mariadb-drupal-data
+docker-compose up -d --build
+```
 
 Once complete, you'll need to use [Drush to make your user account an administrator](#notes), [enable `stage_file_proxy`](#importing-files) and [other development modules](#adding-development-only-modules) ([See Step 6 of 'Build it and Run it'](#build-it-and-run-it)) etc. 
 
@@ -313,12 +381,16 @@ The Stage File Proxy module is already included in govCMS SaaS, it just needs to
 
 **Drush:**
 
-    Mac/Linux:  ahoy drush en -y stage_file_proxy
-    Windows:    docker-compose exec -T drush en -y stage_file_proxy
+```bash
+ahoy drush en -y stage_file_proxy
+docker-compose exec -T drush en -y stage_file_proxy
+```
 
 **govCMS script:**
 
-    docker-compose exec -T cli govcms-deploy
+```bash
+docker-compose exec -T cli govcms-deploy
+```
 
 If you have already imported a SaaS production site database, Stage File Proxy should already have the internal production domain set as the source of the files. No further action required! 
 
@@ -360,38 +432,46 @@ This technique maps an additional local folder to multiple containers, using a [
 **Note: this technique involves rebuilding your containers, so any work within will be destroyed.**
 
 1. Create a new file in the project root called `docker-compose.override.yml`, and paste in the following code:
-```
-version: '2.3'
 
-services:
-  cli:
-    volumes:
-      - ./dev_modules:/app/sites/default/modules/dev_modules:${VOLUME_FLAGS:-delegated}
-  php:
-    volumes:
-      - ./dev_modules:/app/sites/default/modules/dev_modules:${VOLUME_FLAGS:-delegated}
-  test:
-    volumes:
-      - ./dev_modules:/app/sites/default/modules/dev_modules:${VOLUME_FLAGS:-delegated}
-```
+    ```yml
+    version: '2.3'
+
+    services:
+      cli:
+        volumes:
+          - ./dev_modules:/app/sites/default/modules/dev_modules:${VOLUME_FLAGS:-delegated}
+      php:
+        volumes:
+          - ./dev_modules:/app/sites/default/modules/dev_modules:${VOLUME_FLAGS:-delegated}
+      test:
+        volumes:
+          - ./dev_modules:/app/sites/default/modules/dev_modules:${VOLUME_FLAGS:-delegated}
+    ```
+
 2. Create a folder called `dev_modules` in the project root. **Remember to add it to gitignore, so your dev modules don't get saved in the project repository.**
 
 3. Rebuild the Docker containers: 
 
-        Mac/Linux:  ahoy down; ahoy build
-        Windows:    docker-compose down; docker-compose up -d --build
+    ```bash
+    ahoy down; ahoy build
+    docker-compose down; docker-compose up -d --build
+    ```
 
 4. Download the desired module to the `dev_modules` folder inside the `test` container (alternately, you can manually download modules into `dev_modules` locally and unzip them there, and they should also appear in the containers): 
 
-        Mac/Linux:  ahoy drush dl ${module_name} --destination='/app/sites/default/modules/dev_modules'
-        Windows:    docker-compose exec -T test drush dl ${module_name} --destination='/app/sites/default/modules/dev_modules'
+    ```bash
+    ahoy drush dl ${module_name} --destination='/app/sites/default/modules/dev_modules'
+    docker-compose exec -T test drush dl ${module_name} --destination='/app/sites/default/modules/dev_modules'
+    ```
 
     If you see a message showing a different path, check the [Known Issues](#known-issues-and-workarounds).
 
 5. You should be able to enable your new module from the Modules UI (if you are an Admin) or via drush: 
 
-        Mac/Linux:  ahoy drush en ${module_name}
-        Windows:    docker-compose exec -T test drush en ${module_name}
+    ```bash
+    ahoy drush en ${module_name}
+    docker-compose exec -T test drush en ${module_name}
+    ```
 
 
 ## Shutting down your computer without losing the work inside your containers
@@ -402,13 +482,17 @@ Docker containers will remain intact unless you explicitly delete them. This mea
 
 To stop your containers for later use, run:
 
-    Mac/Linux:  ahoy stop
-    Windows:    docker-compose stop
+```bash
+ahoy stop
+docker-compose stop
+```
 
 To start them again later, run:
 
-    Mac/Linux:  ahoy restart
-    Windows:    docker-compose start
+```bash
+ahoy restart
+docker-compose start
+```
 
 When the containers are stopped, you can safely shut down your computer without losing work.  
 
@@ -422,17 +506,22 @@ Before pushing anything back up to GitLab, you should confirm your local Git use
 
 You can check your global Git user account details by inspecting `user.name` and `user.email` via:
     
-    git config --global --list
+```bash
+git config --global --list
+```
 
 You can then check your _local_ Git details with:
 
-    git config --local --list
+```bash
+git config --local --list
+```
 
 You can then specify different user details for specific repositories using this:
 
-    git config --local user.name '${your GitLab account username}'
-    git config --local user.email ${your GitLab account email}
-
+```bash
+git config --local user.name '${your GitLab account username}'
+git config --local user.email ${your GitLab account email}
+```
 
 
 ## Known issues and workarounds
@@ -474,15 +563,12 @@ You can then specify different user details for specific repositories using this
 - Unless you import a database dump from another site, the out-of-the-box govCMS site will only contain the user 'admin'.
 - If you import a database dump from a site where your user account is NOT an administrator, you can become one by assigning your account the administrator role running:
 
-        Mac/Linux:  ahoy drush urol 'administrator' ${account email, user ID or 'username in quotes'}
-        Windows:    docker-compose exec -T test drush urol 'administrator' ${account email, user ID or 'username in quotes'}
+    ```bash
+    ahoy drush urol 'administrator' ${account email, user ID or 'username in quotes'}
+    docker-compose exec -T test drush urol 'administrator' ${account email, user ID or 'username in quotes'}
+    ```
 
     The super admin user ID will always be '1'.
 
 - If you import a database from the govCMS Dashboard, it will be automatically sanitized. Emails and passwords will have changed, so to change them you must use the User ID or username.
 - If a Docker build seems to be taking forever, check a password prompt from Docker hasn't opened somewhere requesting access to your hard drive. There's no progress indicator for the build steps, so it can be hard to tell if anything is happening. 
-
-
-## TODO 
-
-* Explain how to use drush
