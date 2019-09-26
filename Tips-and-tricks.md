@@ -21,6 +21,6 @@ commands:
   mygreatcommand:
   ```
 
-Then I can run `ahoy mycommands mygreatcommand`. This is useful on saas since I can’t commit the `.ahoy.yml` then it’s annoying if i lose my changes. Also it minimises the changes a colleague needs to do to get my commands.
+You can now run `ahoy mycommands mygreatcommand`. This is useful on saas since you can’t commit the `.ahoy.yml` then it’s annoying to lose your changes. This also minimises the number of changes a colleague needs to make to start using my custom commands.
 
 
