@@ -1,6 +1,6 @@
 **If this material is printed, it is a copy of the "An all-in-one developer guide govCMS SaaS" on the [GovCMS Wiki] (https://github.com/govCMS/govCMS/wiki). Please update the wiki if you have any corrections or improvements.**
 
-# GovCMS SaaS project
+# GovCMS SaaS project guide
 
 **Current as of 21 February 2019.**
 
@@ -35,14 +35,15 @@ full version:    the entire command in its elongated and transparent glory
 
 Ahoy can normally be used for MacOS and Linux, but the full versions should work for everyone.
 
-
 **Be sure to read the '[Known issues and workarounds](#known-issues-and-workarounds)' section at the end of this document.** You might also want to check out the [Troubleshooting page](https://github.com/govCMS/govCMS/wiki/Troubleshooting), it contains common errors and fixes.
 
 ## Contents
 
+<!-- MarkdownTOC levels="1,2" autolink="true" -->
+
 - [Official source material](#official-source-material)
 - [Requirements](#requirements)
-- [Development Rules](#development-rules)
+- [Development rules](#development-rules)
 - [Setting up a site](#setting-up-a-site)
 - [Image updates](#image-updates)
 - [Importing an existing site](#importing-an-existing-site)
@@ -52,7 +53,10 @@ Ahoy can normally be used for MacOS and Linux, but the full versions should work
 - [Known issues and workarounds](#known-issues-and-workarounds)
 - [Notes](#notes)
 
-### Official source material
+<!-- /MarkdownTOC -->
+
+
+## Official source material
 
 You don't need to read it for this project, but sometimes it's nice to know the background :) 
 
