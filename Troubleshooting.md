@@ -1,16 +1,20 @@
 This is a collection of issues encountered by govCMS users, and the ways they either got around them or died trying. If you've hit a problem you don't see here, [add it in](https://github.com/govCMS/govCMS/wiki/Troubleshooting/_edit)! Be sure to include a paste of your error messages, so users can find theirs on this page.
 
+## Contents
+
 - [Can't login to my new local govCMS site](#can-t-login-to-my-new-local-govcms-site)
 - [Images don't appear up on my local site](#images-don-t-appear-up-on-my-local-site)
 - [Browser shows '`No input file specified`' error when visitig project's URL](#browser-shows---no-input-file-specified---error-when-visitig-project-s-url)
 - [Custom theme not appearing in browser](#custom-theme-not-appearing-in-browser)
 - [No theme is rendering at all, just plain text on a white screen and errors about files!](#no-theme-is-rendering-at-all--just-plain-text-on-a-white-screen-and-errors-about-files-)
-- [Docker pull failing](#docker-pull-failing)
+- [`docker pull` failing](#-docker-pull--failing)
 - [`pygmy up` failing](#-pygmy-up--failing)
 - [`docker login` failing](#-docker-login--failing)
-- [`docker-compose up` not working](#-docker-compose-up--not-working)
+- [`docker-compose up` failing](#-docker-compose-up--failing)
+
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 
 
 
@@ -73,7 +77,7 @@ This is normally caused by a missing `tmp` directory.
 
 To fix it, create a new directory called `tmp` under `sites/default/files` (or wherever you have Drupal set to store it's temporary files).
 
-## Docker pull failing
+## `docker pull` failing
 
 ### Error shown in command line
 
@@ -110,7 +114,7 @@ Error saving credentials: error storing credentials - err: exit status 1, out: '
 To fix this, open Keychain and lock/unlock your login keychain. Right click on the padlock.
 
 
-## `docker-compose up` not working
+## `docker-compose up` failing
 
 Discovered on MacOS.
 
