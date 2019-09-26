@@ -97,11 +97,9 @@ To fix this, add a `-T` flag to the `exec` command:
 docker-compose exec -T cli drush sql-cli < mydatabase.sql
 ```
 
-**On Windows**, you may need to install `[winpty](https://github.com/rprichard/winpty)` 
+**On Windows**, if the `-T` flag doesn't help, you may need to install [winpty](https://github.com/rprichard/winpty), which gives Unix-like powers to Windows console programs.
 
 To use it, simply prefix your command with `winpty <command>`.
-
-If you exclude the -T flag, Docker may complain that the . the -T flag disables it.
 
 
 ## `pygmy up` failing
@@ -139,9 +137,9 @@ This is normally caused by not being logged into the GitLab registry where the i
 docker login gitlab-registry-production.govcms.amazee.io
 ```
 
-Log in with your govCMS GitLab username (e.g. email address) and your Personal Access Token (PAT) as the password. If you don't have a Personal Access Token (PAT), you may not have a GitLab account set up with GovCMS. GovCMS runs their own hosted instance of GitLab, which is separate from https://www.gitlab.com 
+Log in with your govCMS GitLab username (e.g. email address) and your Personal Access Token (PAT) as the password (setting up SSH access to GitLab will save you needing to do this repeatedly). 
 
-Setting up SSH access to GitLab will save you needing to do this repeatedly. 
+If you don't have a Personal Access Token (PAT), you may not have a GitLab account set up with GovCMS. GovCMS runs their own hosted instance of GitLab, which is separate from https://www.gitlab.com. 
 
 
 
@@ -189,9 +187,13 @@ ERROR: Encountered errors while bringing up the project.
 ```
 
 ### Solution 1
-Didn't work: Tried 'netstat -a -b' but nothing run on port 80
+
+Didn't work: Tried `netstat -a -b` but nothing was running on port `80`.
+
 Worked: Restarted docker
 
 ### Solution 2
+
 Didn't work: Restarting docker  
-Worked: CMD 'netstat -a -b' to see what was running on port 80 and killed the process via task manager - was httpd.exe, i.e Apache which is odd as I didn't have WAMP running.  
+
+Worked: CMD `netstat -a -b` to see what was running on port `80` and killed the process via Task Manager; it was `httpd.exe`, i.e Apache
