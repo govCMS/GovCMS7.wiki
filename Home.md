@@ -2,7 +2,7 @@
 
 Welcome to the GovCMS developer wiki. This is a community maintained wiki which is curated by the GovCMS team at the Department of Finance. The goal is to use clear language, useful overviews, and supplement this with links to other resources.
 
-**_Important: this documentation is currently being re-written, and some sections may be incomplete or incorrect. If something doesn't make sense or is plain wrong, either fix it or [lodge an issue so it can be addressed for everyone](https://github.com/govCMS/govCMS/issues). Items marked with '@TODO' may already exist somewhere in this guide, but might need re-writing._**
+**_Important: this documentation is currently being re-written, and some sections may be incomplete or incorrect. If something doesn't make sense or is plain wrong, either fix it or [lodge an issue so it can be addressed for everyone](https://github.com/govCMS/govCMS/issues). Items marked with '@TODO' may have already been addressed somewhere in this guide, but might need re-writing._**
 
 During 2019, you can contact [Simon Hobbs](mailto:simon@hobbs.id.au) if there are serious issues with accuracy or structure in the documentation.
 
@@ -23,7 +23,7 @@ During 2019, you can contact [Simon Hobbs](mailto:simon@hobbs.id.au) if there ar
  - @TODO: A detailed technical breakdown of how govCMS works, aimed mainly at developers
  - @TODO: Clear examples of how to use it on Windows, Linux and Mac OS
  - @TODO: A clear guide to start developing your own projects with it, including setting up local development sites
- - @TODO: Troubleshooting information for common issues
+ - Troubleshooting information for common issues.
 
 **What you won't find here**
 
@@ -49,11 +49,9 @@ Good doco saves lives. Here's how you can help make this resource useful for eve
 
 ### Handy documentation tools
 
-Where practical, please use http://asciiflow.com to draw diagrams.
-
-Feel free to use the [Scratchpad](https://github.com/govCMS/govCMS/wiki/_Scratch-pad) for incoming material or questions.
-
-TO quickly generate Github-style TOCs, try out `[MarkdownTOC](https://github.com/naokazuterada/MarkdownTOC)` for Sublime Text 3 - it's platform agnostic. 
+- Where practical, please use http://asciiflow.com to draw diagrams.
+- Feel free to use the [Scratchpad](https://github.com/govCMS/govCMS/wiki/_Scratch-pad) for incoming material or questions.
+- To quickly generate Github-style TOCs, try out [`MarkdownTOC`](https://github.com/naokazuterada/MarkdownTOC) for Sublime Text 3 - it's platform agnostic. 
 
 ## Get started: What do you want to do?
 
@@ -79,8 +77,10 @@ TO quickly generate Github-style TOCs, try out `[MarkdownTOC](https://github.com
 
     There's a few places you can go:
 
-    * Check out the [Developer Guide](https://github.com/govCMS/govCMS/wiki/An-all-in-one-developer-guide-govCMS-SaaS), in particular the [Known issues and workarounds](https://github.com/govCMS/govCMS/wiki/An-all-in-one-developer-guide-govCMS-SaaS#known-issues-and-workarounds) section
-    * See if [someone else has already encountered your issue](https://github.com/govCMS/govCMS/wiki/0.1-Finding-resources#user-content-communication-channels), and if a solution has been found
+    * Check out the [Troubleshooting section](https://github.com/govCMS/govCMS/wiki/Troubleshooting)
+    * Read over the [Developer Guide](https://github.com/govCMS/govCMS/wiki/An-all-in-one-developer-guide-govCMS-SaaS), in particular the [Known issues and workarounds section](https://github.com/govCMS/govCMS/wiki/An-all-in-one-developer-guide-govCMS-SaaS#known-issues-and-workarounds)
+    * Have you looked at the [Tips and tricks section](https://github.com/govCMS/govCMS/wiki/Tips-and-tricks)?
+    * Use the community! Ask if [someone else has already encountered your issue](https://github.com/govCMS/govCMS/wiki/0.1-Finding-resources#user-content-communication-channels), and if a solution has been found
     * If you're a SaaS/PaaS customer, you can [lodge a support ticket](https://www.govcms.support/support/login).
 
  - **I'm managing a project that uses govCMS, and want to know more about governance and security**
