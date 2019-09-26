@@ -161,7 +161,6 @@ ERROR: Encountered errors while bringing up the project.
 Didn't work: Tried 'netstat -a -b' but nothing run on port 80
 Worked: Restarted docker
 
-### Solution 2
-10/4/2019  
+### Solution 2 
 Didn't work: Restarting docker  
 Worked: CMD 'netstat -a -b' to see what was running on port 80 and killed the process via task manager - was httpd.exe, i.e Apache which is odd as I didn't have WAMP running.  
