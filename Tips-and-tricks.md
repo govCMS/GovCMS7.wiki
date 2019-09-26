@@ -13,7 +13,6 @@ To add custom ahoy commands, add this to your `.ahoy.yml` file:
 
 And then in `mycommands.ahoy.yml`
 ```
----
 ahoyapi: v2
 usage: Project specific ahoy commands.
 
