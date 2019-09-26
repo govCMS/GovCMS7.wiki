@@ -2,7 +2,7 @@ This is a collection of issues encountered by govCMS users, and the ways they ei
 
 **_Be sure to include any error messages, so users find this page when they google theirs!_**
 
-## Contents
+## On this page
 
 <!-- MarkdownTOC levels="2" autolink="true" -->
 
