@@ -1,4 +1,4 @@
-his is a collection of handy commands and tricks from govCMS users. Feel free to add any tidbits you find useful!  
+This is a collection of handy commands and tricks from govCMS users. Feel free to add any tidbits you find useful!  
 
 ## Ahoy
 
