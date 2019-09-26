@@ -22,7 +22,7 @@ This is a collection of issues encountered by govCMS users, and the ways they ei
 
 ## I can't log into my new local govCMS site, the password reset doesn't work!
 
-GovCMS installs with a single-use login for the admin user, but refuses to allow setting a new password when propmted. This is a known bug. 
+GovCMS installs with a single-use login for the admin user, but refuses to allow setting a new password when prompted. This is a known bug. 
 
 Running `ahoy login` or `docker-compose exec -T test drush uli` may fail with the error `Password may only be changed in 24 hours from the last change`.
 
