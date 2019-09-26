@@ -53,6 +53,7 @@ Where practical, please use http://asciiflow.com to draw diagrams.
 
 Feel free to use the [Scratchpad](https://github.com/govCMS/govCMS/wiki/_Scratch-pad) for incoming material or questions.
 
+TO quickly generate Github-style TOCs, try out `[MarkdownTOC](https://github.com/naokazuterada/MarkdownTOC)` for Sublime Text 3 - it's platform agnostic. 
 
 ## Get started: What do you want to do?
 
