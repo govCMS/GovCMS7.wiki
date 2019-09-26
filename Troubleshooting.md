@@ -4,19 +4,19 @@ This is a collection of issues encountered by govCMS users, and the ways they ei
 
 ## Contents
 
-- [Can't login to my new local govCMS site](#can-t-login-to-my-new-local-govcms-site)
-- [Content images don't appear up on my local site](#content-images-don-t-appear-up-on-my-local-site)
-- [Browser shows `No input file specified` error when visitig project's URL](#browser-shows--no-input-file-specified--error-when-visitig-project-s-url)
+<!-- MarkdownTOC levels="2" autolink="true" -->
+
+- [Can't login to my new local govCMS site](#cant-login-to-my-new-local-govcms-site)
+- [Content images don't appear up on my local site](#content-images-dont-appear-up-on-my-local-site)
+- [Browser shows `No input file specified` error when visitig project's URL](#browser-shows-no-input-file-specified-error-when-visitig-projects-url)
 - [Custom theme not appearing in browser](#custom-theme-not-appearing-in-browser)
-- [No theme is rendering at all, just plain text on a white screen and errors about files!](#no-theme-is-rendering-at-all--just-plain-text-on-a-white-screen-and-errors-about-files-)
-- [`docker pull` failing](#-docker-pull--failing)
-- [`pygmy up` failing](#-pygmy-up--failing)
-- [`docker login` failing](#-docker-login--failing)
-- [`docker-compose up` failing](#-docker-compose-up--failing)
+- [No theme is rendering at all, just plain text on a white screen and errors about files!](#no-theme-is-rendering-at-all-just-plain-text-on-a-white-screen-and-errors-about-files)
+- [`docker pull` failing](#docker-pull-failing)
+- [`pygmy up` failing](#pygmy-up-failing)
+- [`docker login` failing](#docker-login-failing)
+- [`docker-compose up` failing](#docker-compose-up-failing)
 
-
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
-
+<!-- /MarkdownTOC -->
 
 
 ## Can't login to my new local govCMS site
