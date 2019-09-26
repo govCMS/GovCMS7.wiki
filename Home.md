@@ -76,6 +76,8 @@ Feel free to use the [Scratchpad](https://github.com/govCMS/govCMS/wiki/_Scratch
 
     There's a few places you can go:
 
+    * Check out the [Troubleshooting page](https://github.com/govCMS/govCMS/wiki/Troubleshooting)
+    * Check out the [Tips and tricks](https://github.com/govCMS/govCMS/wiki/Tips-and-tricks)
     * Check out the [Developer Guide](https://github.com/govCMS/govCMS/wiki/An-all-in-one-developer-guide-govCMS-SaaS), in particular the [Known issues and workarounds](https://github.com/govCMS/govCMS/wiki/An-all-in-one-developer-guide-govCMS-SaaS#known-issues-and-workarounds) section
     * See if [someone else has already encountered your issue](https://github.com/govCMS/govCMS/wiki/0.1-Finding-resources#user-content-communication-channels), and if a solution has been found
     * If you're a SaaS/PaaS customer, you can [lodge a support ticket](https://www.govcms.support/support/login).
