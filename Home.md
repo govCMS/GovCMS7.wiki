@@ -40,7 +40,7 @@ Good doco saves lives. Here's how you can help make this resource useful for eve
 3. **Don't just talk. Show**. Include _thorough, realistic_ examples of things in action wherever possible. Basically the polar opposite of [Git's doco](https://git-scm.com/docs/git-branch).
 4. **Provide copy-paste-ready samples**. This lets everyone get on with it with minimal friction, and lets users see it work as intended.
 5. **Include reminders whenever it's relevant**. Don't rely on users remembering specific details from other docos. If something matters, mention it. Balance duplication with the right time and place. 
-6. **Write for Drupal 8 first** [Drupal 7 will be officially End Of Life (EOL)](https://www.drupal.org/psa-2019-02-25) in November 2021. This doesn't mean neglect Drupal 7, but do consider if your contributions will still make sense when D7 is not longer supported.
+6. **Write for Drupal 8 first**. [Drupal 7 will be officially End Of Life (EOL)](https://www.drupal.org/psa-2019-02-25) in November 2021. This doesn't mean neglect Drupal 7, but do consider if your contributions will still make sense when D7 is not longer supported.
 7. **When using acronyms, include the full text at least once on each page**. Seriously, why the face (wtf)?
 8. **If a page is getting long, include a Table of Contents (TOC) or 'On this page' list**. This lets users quickly scan the page and get to the relevant bits faster.
 9. **Try to use existing top-level sections**. Consider where your changes will fit into the bigger picture - do they relate to existing sections, or are they significant enough to warrant another?.
