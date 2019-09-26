@@ -3,7 +3,7 @@ This is a collection of issues encountered by govCMS users, and the ways they ei
 
 ## Can't login to my new local govCMS site
 
-GovCMS installs with a single-use login for the admin user, but refuses to allow setting a new password when propmted. 
+GovCMS installs with a single-use login for the admin user, but refuses to allow setting a new password when propmted. This is a known bug. 
 
 Running `ahoy login` or `docker-compose exec -T test drush uli` may fail with the error `Password may only be changed in 24 hours from the last change`.
 
@@ -48,11 +48,17 @@ The fix is to:
     ```
 2. Then flush all your website caches:
 
-    `docker-compose exec -T test drush cc all` or `ahoy drush cc all`
+    `docker-compose exec -T test drush cc all` 
+
+    or 
+
+    `ahoy drush cc all`
 
 ## No theme is rendering at all, just plain text on a white screen and errors about files!
 
-This is normally caused by a missing `tmp` directory. To fix it, create a new directory called `tmp` under `sites/default/files` (or wherever you have Drupal set to store it's temporary files).
+This is normally caused by a missing `tmp` directory. 
+
+To fix it, create a new directory called `tmp` under `sites/default/files` (or wherever you have Drupal set to store it's temporary files).
 
 ## Docker pull failing
 
@@ -67,31 +73,37 @@ This is normally caused by not being logged into the GitLab registry where the i
 
 `docker login gitlab-registry-production.govcms.amazee.io`
 
-Enter username (e.g. email address)
-Enter password (e.g. Personal Access Token)
+Log in with your govCMS GitLab username (e.g. email address) and your Personal Access Token (PAT) as the password. If you don't have a Personal Access Token (PAT), you may not have a GitLab account set up with GovCMS. GovCMS runs their own hosted instance of GitLab, which is separate from https://www.gitlab.com 
 
-If you don't have a Personal Access Token (PAT), you may not have a GitLab account set up with GovCMS. GovCMS runs their own hosted instance of GitLab, which is separate from https://www.gitlab.com 
+Setting up SSH access to GitLab will save you needing to do this repeatedly. 
+
 
 ## `pygmy up` failing
 
+Discovered on MacOS.
+
+Docker may be running on another user's profile. Try restarting your computer.
 
 
+## `docker login` failing
 
-### MAC
+Discovered on MacOS.
 
-Restarting the Mac fixed the issue - Docker was running on another user's profile which I think was causing the issue.
-
-## MAC - Docker login failing
-
-### Issue
+### Error in command line
+```
 Error saving credentials: error storing credentials - err: exit status 1, out: 'The user name or passphrase you entered is not correct.'
+```
 
-### Solution
-Open Keychain and lock / unlock your login keychain. Right click on the padlock.
+To fix this, open Keychain and lock/unlock your login keychain. Right click on the padlock.
 
-## Docker-compose up not working
+
+## `docker-compose up` not working
+
+Discovered on MacOS.
 
 ### Issue - Instance 1
+
+```
 Creating network "gov8-site_default" with the default driver
 Creating gov8-site_mariadb_1 ...
 Creating gov8-site_solr_1    ... error
@@ -102,8 +114,11 @@ Creating gov8-site_nginx_1   ...
 Creating gov8-site_test_1    ...
 
 ERROR: for gov8-site_solr_1  Cannot start service solr: driver failed programming external connectivity on endpoint... ...input/output error
+```
 
 ### Issue - Instance 2
+
+```
 Starting gov8-sitename_mariadb_1 ... error
 Starting gov8-sitename_redis_1   ...
 Starting gov8-sitename_solr_1    ...
@@ -123,6 +138,7 @@ ERROR: for mariadb  Cannot start service mariadb: driver failed programming exte
 
 ERROR: for solr  Cannot start service solr: driver failed programming external connectivity on endpoint gov8-sitename_solr_1 '(...: Error starting userland proxy: mkdir /port/tcp:0.0.0.0:... input/output error
 ERROR: Encountered errors while bringing up the project.
+```
 
 ### Solution 1
 Didn't work: Tried 'netstat -a -b' but nothing run on port 80
