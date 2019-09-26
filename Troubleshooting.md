@@ -9,7 +9,7 @@ This is a collection of issues encountered by govCMS users, and the ways they ei
 - [I can't log into my new local govCMS site, the password reset doesn't work!](#i-cant-log-into-my-new-local-govcms-site-the-password-reset-doesnt-work)
 - [Content images don't appear up on my local site](#content-images-dont-appear-up-on-my-local-site)
 - [Browser shows `No input file specified` error when visiting project's URL](#browser-shows-no-input-file-specified-error-when-visiting-projects-url)
-- [Custom theme not appearing in browser](#custom-theme-not-appearing-in-browser)
+- [My custom theme doesn't appear in the `Themes` admin page](#my-custom-theme-doesnt-appear-in-the-themes-admin-page)
 - [No theme is rendering at all, just plain text on a white screen and errors about files!](#no-theme-is-rendering-at-all-just-plain-text-on-a-white-screen-and-errors-about-files)
 - [I get `input device is not a TTY` when running certain `docker-compose` commands](#i-get-input-device-is-not-a-tty-when-running-certain-docker-compose-commands)
 - [`pygmy up` failing](#pygmy-up-failing)
@@ -53,9 +53,9 @@ To fix this, either:
 2. Run `docker-compose down`, then uncomment `line 31` of `.env` file and run `docker-compose up -d`
 
 
-## Custom theme not appearing in browser
+## My custom theme doesn't appear in the `Themes` admin page
 
-If you've added a sub theme into your website's `theme` directory, but it isn't show up under `Admin > Appearances`, it may be a permissions issue preventing Docker from accessing the new files.
+If you've added a sub theme into your website's `theme` directory, but it isn't show up under `Admin > Appearance`, it may be a permissions issue preventing Docker from accessing the new files.
 
 The fix is to:
 
