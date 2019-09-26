@@ -8,13 +8,14 @@ This is a collection of issues encountered by govCMS users, and the ways they ei
 
 - [Can't login to my new local govCMS site](#cant-login-to-my-new-local-govcms-site)
 - [Content images don't appear up on my local site](#content-images-dont-appear-up-on-my-local-site)
-- [Browser shows `No input file specified` error when visitig project's URL](#browser-shows-no-input-file-specified-error-when-visitig-projects-url)
+- [Browser shows `No input file specified` error when visiting project's URL](#browser-shows-no-input-file-specified-error-when-visiting-projects-url)
 - [Custom theme not appearing in browser](#custom-theme-not-appearing-in-browser)
 - [No theme is rendering at all, just plain text on a white screen and errors about files!](#no-theme-is-rendering-at-all-just-plain-text-on-a-white-screen-and-errors-about-files)
-- [`docker pull` failing](#docker-pull-failing)
+- [I get `input device is not a TTY` when running certain `docker-compose` commands](#i-get-input-device-is-not-a-tty-when-running-certain-docker-compose-commands)
 - [`pygmy up` failing](#pygmy-up-failing)
-- [`docker login` failing](#docker-login-failing)
-- [`docker-compose up` failing](#docker-compose-up-failing)
+- [`docker login` failing with credentials error](#docker-login-failing-with-credentials-error)
+- [`docker pull` failing with 'Access Denied' error](#docker-pull-failing-with-access-denied-error)
+- [`docker-compose up` failing when it reaches SOLR containers](#docker-compose-up-failing-when-it-reaches-solr-containers)
 
 <!-- /MarkdownTOC -->
 
@@ -40,7 +41,7 @@ Freshly imported sites will only include the database and tracked codebase, so i
 
 The [fix for this is detailed in the SaaS Developer Guide](https://github.com/govCMS/govCMS/wiki/An-all-in-one-developer-guide-govCMS-SaaS#to-set-up-stage-file-proxy).
 
-## Browser shows `No input file specified` error when visitig project's URL
+## Browser shows `No input file specified` error when visiting project's URL
 
 This normally indicates that there is no website living inside your project. 
 
@@ -60,7 +61,7 @@ The fix is to:
 
 1. Reset Docker Desktop to inherit and sharing permission changes:
 
-    ```
+    ```bash
     docker-compose stop
     docker-compose up -d
     ```
@@ -78,22 +79,29 @@ This is normally caused by a missing `tmp` directory.
 
 To fix it, create a new directory called `tmp` under `sites/default/files` (or wherever you have Drupal set to store it's temporary files).
 
-## `docker pull` failing
 
-### Error shown in command line
+## I get `input device is not a TTY` when running certain `docker-compose` commands
 
-``` 
-Using default tag: latest
-Error response from daemon: Get https://gitlab-registry-production.govcms.amazee.io/v2/sandbox/_site_name_/mariadb-drupal-data/manifests/latest: unauthorized: HTTP Basic: Access denied
+Issue on Mac OS and Windows.
+
+`docker-compose exec` runs with TTY allocation by default. Sometimes, Docker complains that it doesn't want it when running certain commands, e.g:
+
+```bash
+docker-compose exec cli drush sql-cli < mydatabase.sql
+the input device is not a TTY
 ```
 
-This is normally caused by not being logged into the GitLab registry where the images live. To fix it, log in with:
+To fix this, add a `-T` flag to the `exec` command:
 
-`docker login gitlab-registry-production.govcms.amazee.io`
+```bash
+docker-compose exec -T cli drush sql-cli < mydatabase.sql
+```
 
-Log in with your govCMS GitLab username (e.g. email address) and your Personal Access Token (PAT) as the password. If you don't have a Personal Access Token (PAT), you may not have a GitLab account set up with GovCMS. GovCMS runs their own hosted instance of GitLab, which is separate from https://www.gitlab.com 
+**On Windows**, you may need to install `[winpty](https://github.com/rprichard/winpty)` 
 
-Setting up SSH access to GitLab will save you needing to do this repeatedly. 
+To use it, simply prefix your command with `winpty <command>`.
+
+If you exclude the -T flag, Docker may complain that the . the -T flag disables it.
 
 
 ## `pygmy up` failing
@@ -103,11 +111,12 @@ Discovered on MacOS.
 Docker may be running on another user's profile. Try restarting your computer.
 
 
-## `docker login` failing
+## `docker login` failing with credentials error
 
 Discovered on MacOS.
 
 ### Error in command line
+
 ```
 Error saving credentials: error storing credentials - err: exit status 1, out: 'The user name or passphrase you entered is not correct.'
 ```
@@ -115,7 +124,28 @@ Error saving credentials: error storing credentials - err: exit status 1, out: '
 To fix this, open Keychain and lock/unlock your login keychain. Right click on the padlock.
 
 
-## `docker-compose up` failing
+## `docker pull` failing with 'Access Denied' error
+
+### Error shown in command line
+
+```
+Using default tag: latest
+Error response from daemon: Get https://gitlab-registry-production.govcms.amazee.io/v2/sandbox/_site_name_/mariadb-drupal-data/manifests/latest: unauthorized: HTTP Basic: Access denied
+```
+
+This is normally caused by not being logged into the GitLab registry where the images live. To fix it, log in with:
+
+```bash
+docker login gitlab-registry-production.govcms.amazee.io
+```
+
+Log in with your govCMS GitLab username (e.g. email address) and your Personal Access Token (PAT) as the password. If you don't have a Personal Access Token (PAT), you may not have a GitLab account set up with GovCMS. GovCMS runs their own hosted instance of GitLab, which is separate from https://www.gitlab.com 
+
+Setting up SSH access to GitLab will save you needing to do this repeatedly. 
+
+
+
+## `docker-compose up` failing when it reaches SOLR containers
 
 Discovered on MacOS.
 
