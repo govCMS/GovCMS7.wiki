@@ -1,10 +1,12 @@
-This is a collection of issues encountered by govCMS users, and the ways they either got around them or died trying. If you've hit a problem you don't see here, [add it in](https://github.com/govCMS/govCMS/wiki/Troubleshooting/_edit)! Be sure to include a paste of your error messages, so users can find theirs on this page.
+This is a collection of issues encountered by govCMS users, and the ways they either got around them or died trying. If you've hit a problem you don't see here, [add it in](https://github.com/govCMS/govCMS/wiki/Troubleshooting/_edit)! 
+
+**_Be sure to include any error messages, so users find this page when users google theirs!_**
 
 ## Contents
 
 - [Can't login to my new local govCMS site](#can-t-login-to-my-new-local-govcms-site)
-- [Images don't appear up on my local site](#images-don-t-appear-up-on-my-local-site)
-- [Browser shows '`No input file specified`' error when visitig project's URL](#browser-shows---no-input-file-specified---error-when-visitig-project-s-url)
+- [Content images don't appear up on my local site](#content-images-don-t-appear-up-on-my-local-site)
+- [Browser shows `No input file specified` error when visitig project's URL](#browser-shows--no-input-file-specified--error-when-visitig-project-s-url)
 - [Custom theme not appearing in browser](#custom-theme-not-appearing-in-browser)
 - [No theme is rendering at all, just plain text on a white screen and errors about files!](#no-theme-is-rendering-at-all--just-plain-text-on-a-white-screen-and-errors-about-files-)
 - [`docker pull` failing](#-docker-pull--failing)
@@ -14,7 +16,6 @@ This is a collection of issues encountered by govCMS users, and the ways they ei
 
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
-
 
 
 
@@ -31,7 +32,7 @@ Mac/Linux:  ahoy drush upwd admin --password='${your-new-password}'
 Windows:    docker-compose exec -T test drush upwd admin --password='${your-new-password}'
 ```
 
-## Images don't appear up on my local site
+## Content images don't appear up on my local site
 
 If you've imported a website, it's normal not to include the entire filebase as this won't be tracked in the website's Git repository (unless you're clinically insane).
 
@@ -39,7 +40,7 @@ Freshly imported sites will only include the database and tracked codebase, so i
 
 The [fix for this is detailed in the SaaS Developer Guide](https://github.com/govCMS/govCMS/wiki/An-all-in-one-developer-guide-govCMS-SaaS#to-set-up-stage-file-proxy).
 
-## Browser shows '`No input file specified`' error when visitig project's URL
+## Browser shows `No input file specified` error when visitig project's URL
 
 This normally indicates that there is no website living inside your project. 
 
@@ -161,6 +162,6 @@ ERROR: Encountered errors while bringing up the project.
 Didn't work: Tried 'netstat -a -b' but nothing run on port 80
 Worked: Restarted docker
 
-### Solution 2 
+### Solution 2
 Didn't work: Restarting docker  
 Worked: CMD 'netstat -a -b' to see what was running on port 80 and killed the process via task manager - was httpd.exe, i.e Apache which is odd as I didn't have WAMP running.  
