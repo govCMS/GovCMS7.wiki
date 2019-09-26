@@ -6,7 +6,7 @@ This is a collection of issues encountered by govCMS users, and the ways they ei
 
 <!-- MarkdownTOC levels="2" autolink="true" -->
 
-- [Can't login to my new local govCMS site](#cant-login-to-my-new-local-govcms-site)
+- [I can't log into my new local govCMS site, the password reset doesn't work!](#i-cant-log-into-my-new-local-govcms-site-the-password-reset-doesnt-work)
 - [Content images don't appear up on my local site](#content-images-dont-appear-up-on-my-local-site)
 - [Browser shows `No input file specified` error when visiting project's URL](#browser-shows-no-input-file-specified-error-when-visiting-projects-url)
 - [Custom theme not appearing in browser](#custom-theme-not-appearing-in-browser)
@@ -20,7 +20,7 @@ This is a collection of issues encountered by govCMS users, and the ways they ei
 <!-- /MarkdownTOC -->
 
 
-## Can't login to my new local govCMS site
+## I can't log into my new local govCMS site, the password reset doesn't work!
 
 GovCMS installs with a single-use login for the admin user, but refuses to allow setting a new password when propmted. This is a known bug. 
 
