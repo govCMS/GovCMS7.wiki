@@ -10,7 +10,7 @@ This guide allows you to spin up a new govCMS Drupal 7 SaaS site locally using D
 
 While anyone can create a new govCMS site via the official distro, importing a govCMS SaaS client site requires appropriate access to the site project repository to have already been granted by the Department of Finance. 
 
-**This involves having an account created by the govCMS team, with access to the appropriate projects.** Your project manager can request this by emailing support@govcms.gov.au.
+**This involves having an account created by the govCMS team, with access to the appropriate projects.** Your project manager can request this by lodging a ticket with the GovCMS Support Desk (preferred), or emailing support@govcms.gov.au.
 
 **Running commands from this documentation**
 
