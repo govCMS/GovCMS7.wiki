@@ -26,7 +26,7 @@ would actually be run as:
 cd  mygreatproject
 ```
 
-So this guide works for people of all operating systems, some commands are shown twice, with the Ahoy version appearing first: 
+To help ensure this guide works for people of all operating systems, some commands are shown twice, with the Ahoy version appearing first: 
 
 ```
 ahoy version:    ahoy nifty shortcut mycommand
