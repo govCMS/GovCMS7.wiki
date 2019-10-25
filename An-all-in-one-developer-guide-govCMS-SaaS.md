@@ -408,7 +408,7 @@ If not, you'll need to set it up manually. To do this through the UI requires yo
 To do this through the command line, run:
 
 ```bash
-ahoy drush variable-set stage_file_proxy_origin ${https://myproductionsite.com}
+ahoy drush variable-set stage_file_proxy_origin '${https://myproductionsite.com}'
 ```
 
 Once Stage File Proxy is running, it will download and save copies of any assets requested by pages loaded in the Docker site, and save them automatically into the local `/files` directory on the Host machine. Docker maps this directory as a Volume to a corresponding location inside the containers.
