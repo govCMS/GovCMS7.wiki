@@ -398,12 +398,18 @@ docker-compose exec -T cli govcms-deploy
 
 If you have already imported a SaaS production site database, Stage File Proxy should already have the internal production domain set as the source of the files. No further action required! 
 
-If not, you'll need to set it up manually. This requires your [User account to have `administrator` access](#notes).
+If not, you'll need to set it up manually. To do this through the UI requires your [User account to have `administrator` access](#notes).
 
 1. In a web browser, log into the site with an account that has administrator access
 2. If it's not already enabled, Visit `${site-url}/admin/modules` and enable the `stage_file_proxy` module
 3. Visit `${site-url}/admin/config/system/stage_file_proxy`
 4. Enter the production site URL into the origin site field and save. You may want to use an internal URL that bypasses any caching systems to ensure you get the latest versions of files (if you have one set up).
+
+To do this through the command line, run:
+
+```bash
+ahoy drush variable-set stage_file_proxy_origin ${https://myproductionsite.com}
+```
 
 Once Stage File Proxy is running, it will download and save copies of any assets requested by pages loaded in the Docker site, and save them automatically into the local `/files` directory on the Host machine. Docker maps this directory as a Volume to a corresponding location inside the containers.
 
