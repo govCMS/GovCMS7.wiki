@@ -328,7 +328,7 @@ GitLab automatically saves the nightly production site database backups as conta
 
 To retrieve the live site's most revent database container backup: 
 
-1. Log into the Docker Contianer Registry with your GitLab Personal Access Token (your account password won't work)
+1. Log into the Docker Container Registry with your GitLab Personal Access Token (your account password won't work)
 
     ```bash
     docker login gitlab-registry-production.govcms.amazee.io -u ${your GitLab login email} -p ${your Personal Access Token}
