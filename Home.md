@@ -14,6 +14,6 @@ If you're looking for something else please refer to **0.1 Finding Resources**.
 ## Wiki guidelines
 
 - Try to use http://asciiflow.com to draw diagrams.
-- Avoid links and ToCs because they break (Github wiki auto-generates links)
+- Ironically avoid internal links and ToCs for now, because they break easily
 - You can create issues in the [issue queue](https://github.com/govCMS/govCMS/issues) for quick feedback/updates.
 
