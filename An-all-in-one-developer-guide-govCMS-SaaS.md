@@ -271,7 +271,7 @@ ahoy pull
 docker image ls --format \"{{.Repository}}:{{.Tag}}\" | grep govcmslagoon/ | grep -v none | xargs -n1 docker pull | cat
 ```
 
-If any updates are found, you'll need to rebuild your containers.
+If any updates are found, you'll need to rebuild your containers with `docker-compose up -d --build`.
 
 
 
