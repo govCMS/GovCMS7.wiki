@@ -266,10 +266,51 @@ netstat -anb | findstr :80
 ## Image updates
 Once your site is running correctly, you should check for updates to the images on which it runs regularly. To check for updates:
 
+GovCMS 8
+```bash
+ahoy pull
+docker image ls --format \"{{.Repository}}:{{.Tag}}\" | grep govcms8lagoon/ | grep -v none | xargs -n1 docker pull | cat
+```
+GovCMS 7
 ```bash
 ahoy pull
 docker image ls --format \"{{.Repository}}:{{.Tag}}\" | grep govcmslagoon/ | grep -v none | xargs -n1 docker pull | cat
 ```
+
+<details>
+  <summary>Detailed instructions: </summary>
+
+Note: Make sure to change beteeen govcmslagoon8 and govcmslagoon accordingly.
+
+All: (stops and deleted the running containers)
+
+        docker-compose down
+
+Linux/Mac: (update stored images)
+
+        ahoy pull
+
+Windows (cmd): (update stored images)
+
+        docker image ls --format "{{.Repository}}:{{.Tag}}" | findstr "govcms8lagoon/" | for /f %f in ('findstr /V "none"') do docker pull %f 
+
+Windows (git bash): (update stored images)
+
+        alias docker="winpty -Xallow-non-tty -Xplain docker"
+        alias docker-compose="winpty -Xallow-non-tty -Xplain docker-compose"
+        docker image ls --format \"{{.Repository}}:{{.Tag}}\" | grep govcms8lagoon/ | grep -v none | awk "{print $1}" | xargs -n1 docker pull | cat
+        # Change alias back (use "unalias docker", if you don't want to use winpty)
+        alias docker="winpty docker"
+        alias docker-compose="winpty docker-compose"
+
+Windows (powershell): (update stored images)
+
+        docker image ls --format "{{.Repository}}:{{.Tag}}" | Select-String -Pattern "govcms8lagoon/" | Select-String -Pattern "none" -NotMatch | ForEach-Object -Process {docker pull $_}
+
+All: (build the new govcms containers now from new images)
+
+        docker-compose build --no-cache
+</details>
 
 If any updates are found, you'll need to rebuild your containers with `docker-compose up -d --build`.
 
