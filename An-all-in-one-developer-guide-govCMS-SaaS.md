@@ -278,7 +278,7 @@ docker image ls --format \"{{.Repository}}:{{.Tag}}\" | grep govcmslagoon/ | gre
 ```
 
 <details>
-  <summary>Detailed instructions: </summary>
+  <summary>Detailed instructions: (and other environments e.g. Windows) </summary>
 
 Note: Make sure to change beteeen govcmslagoon8 and govcmslagoon accordingly.
 
