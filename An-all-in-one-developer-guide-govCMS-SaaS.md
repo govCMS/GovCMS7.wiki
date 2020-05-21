@@ -297,11 +297,9 @@ Windows (cmd): (update stored images)
 Windows (git bash): (update stored images)
 
         alias docker="winpty -Xallow-non-tty -Xplain docker"
-        alias docker-compose="winpty -Xallow-non-tty -Xplain docker-compose"
         docker image ls --format \"{{.Repository}}:{{.Tag}}\" | grep govcms8lagoon/ | grep -v none | awk "{print $1}" | xargs -n1 docker pull | cat
         # Change alias back (use "unalias docker", if you don't want to use winpty)
         alias docker="winpty docker"
-        alias docker-compose="winpty docker-compose"
 
 Windows (powershell): (update stored images)
 
